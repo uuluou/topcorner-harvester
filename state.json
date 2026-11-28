@@ -405,7 +405,7 @@
     "2026-11-27|brest|paris fc",
     "2026-11-27|levante|racing santander"
   ],
-  "lastRun": "2026-11-28T13:03:37.950Z",
+  "lastRun": "2026-11-28T21:06:02.625Z",
   "pending": [
     {
       "date": "2026-11-27",
@@ -445,7 +445,7 @@
       "away": "Rayo Vallecano",
       "league": "esp.1",
       "leagueName": "Spanish LALIGA",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "real betis"
@@ -457,35 +457,11 @@
     },
     {
       "date": "2026-11-28",
-      "home": "Young Africans",
-      "away": "MC Alger",
-      "league": "caf.champions",
-      "leagueName": "CAF Champions League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-11-28",
-      "home": "Frosinone",
-      "away": "Parma",
-      "league": "ita.1",
-      "leagueName": "Italian Serie A",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-11-28",
-      "home": "Al Ettifaq",
-      "away": "Al Hilal",
-      "league": "ksa.1",
-      "leagueName": "Saudi Pro League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-11-28",
       "home": "FC Cologne",
       "away": "SV Elversberg",
       "league": "ger.1",
       "leagueName": "German Bundesliga",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "fc cologne",
@@ -502,7 +478,7 @@
       "away": "Bayern Munich",
       "league": "ger.1",
       "leagueName": "German Bundesliga",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "hamburg sv"
@@ -518,7 +494,7 @@
       "away": "1. FC Union Berlin",
       "league": "ger.1",
       "leagueName": "German Bundesliga",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "mainz"
@@ -534,7 +510,7 @@
       "away": "Schalke 04",
       "league": "ger.1",
       "leagueName": "German Bundesliga",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "sc paderborn 07",
@@ -551,7 +527,7 @@
       "away": "Coventry City",
       "league": "eng.1",
       "leagueName": "English Premier League",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "leeds united"
@@ -563,19 +539,11 @@
     },
     {
       "date": "2026-11-28",
-      "home": "Manchester United",
-      "away": "Brentford",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-11-28",
       "home": "Málaga",
       "away": "Athletic Club",
       "league": "esp.1",
       "leagueName": "Spanish LALIGA",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "malaga"
@@ -587,35 +555,11 @@
     },
     {
       "date": "2026-11-28",
-      "home": "Arouca",
-      "away": "Rio Ave",
-      "league": "por.1",
-      "leagueName": "Portuguese Primeira Liga",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-11-28",
-      "home": "Moreirense",
-      "away": "Santa Clara",
-      "league": "por.1",
-      "leagueName": "Portuguese Primeira Liga",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-11-28",
-      "home": "Excelsior",
-      "away": "Telstar",
-      "league": "ned.1",
-      "leagueName": "Dutch Eredivisie",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-11-28",
       "home": "Esperance Sportive de Tunis",
       "away": "Wiliete SC",
       "league": "caf.champions",
       "leagueName": "CAF Champions League",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "esperance sportive de tunis"
@@ -632,7 +576,7 @@
       "away": "Maghreb As De Fès",
       "league": "caf.champions",
       "leagueName": "CAF Champions League",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "pyramids fc",
@@ -645,35 +589,11 @@
     },
     {
       "date": "2026-11-28",
-      "home": "Zamalek",
-      "away": "Club Africain",
-      "league": "caf.champions",
-      "leagueName": "CAF Champions League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-11-28",
-      "home": "Angers",
-      "away": "Lens",
-      "league": "fra.1",
-      "leagueName": "French Ligue 1",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-11-28",
-      "home": "Torino",
-      "away": "Lazio",
-      "league": "ita.1",
-      "leagueName": "Italian Serie A",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-11-28",
       "home": "Ipswich Town",
       "away": "Aston Villa",
       "league": "eng.1",
       "leagueName": "English Premier League",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "ipswich town"
@@ -685,27 +605,11 @@
     },
     {
       "date": "2026-11-28",
-      "home": "Elche",
-      "away": "Atlético Madrid",
-      "league": "esp.1",
-      "leagueName": "Spanish LALIGA",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-11-28",
-      "home": "VfB Stuttgart",
-      "away": "Eintracht Frankfurt",
-      "league": "ger.1",
-      "leagueName": "German Bundesliga",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-11-28",
       "home": "Al Ahli",
       "away": "Al Taawoun",
       "league": "ksa.1",
       "leagueName": "Saudi Pro League",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "al ahli"
@@ -717,19 +621,11 @@
     },
     {
       "date": "2026-11-28",
-      "home": "Charlotte FC",
-      "away": "Chicago Fire FC",
-      "league": "usa.1",
-      "leagueName": "MLS",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-11-28",
       "home": "PSV Eindhoven",
       "away": "Go Ahead Eagles",
       "league": "ned.1",
       "leagueName": "Dutch Eredivisie",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "psv eindhoven"
@@ -745,125 +641,13 @@
       "away": "Alverca",
       "league": "por.1",
       "leagueName": "Portuguese Primeira Liga",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "academico de viseu"
         ],
         "away": [
           "alverca"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-28",
-      "home": "RSB Berkane",
-      "away": "Colombe Sportiv Du Dja Et Lobo",
-      "league": "caf.champions",
-      "leagueName": "CAF Champions League",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "rsb berkane"
-        ],
-        "away": [
-          "colombe sportiv du dja et lobo"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-28",
-      "home": "Houston Dynamo FC",
-      "away": "San Jose Earthquakes",
-      "league": "usa.1",
-      "leagueName": "MLS",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-11-28",
-      "home": "Internazionale",
-      "away": "Genoa",
-      "league": "ita.1",
-      "leagueName": "Italian Serie A",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "internazionale"
-        ],
-        "away": [
-          "genoa"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-28",
-      "home": "Le Havre AC",
-      "away": "Strasbourg",
-      "league": "fra.1",
-      "leagueName": "French Ligue 1",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-11-28",
-      "home": "Le Mans",
-      "away": "Lille",
-      "league": "fra.1",
-      "leagueName": "French Ligue 1",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-11-28",
-      "home": "Nice",
-      "away": "Troyes",
-      "league": "fra.1",
-      "leagueName": "French Ligue 1",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-11-28",
-      "home": "Paris Saint-Germain",
-      "away": "Lorient",
-      "league": "fra.1",
-      "leagueName": "French Ligue 1",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "paris saint germain"
-        ],
-        "away": [
-          "lorient"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-28",
-      "home": "Real Madrid",
-      "away": "Alavés",
-      "league": "esp.1",
-      "leagueName": "Spanish LALIGA",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-11-28",
-      "home": "SC Cambuur",
-      "away": "Sparta Rotterdam",
-      "league": "ned.1",
-      "leagueName": "Dutch Eredivisie",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-11-28",
-      "home": "Vitória de Guimaraes",
-      "away": "Estrela",
-      "league": "por.1",
-      "leagueName": "Portuguese Primeira Liga",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "vitoria de guimaraes"
-        ],
-        "away": [
-          "estrela"
         ]
       }
     },
@@ -936,8 +720,8 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-11-28T13:03:38.218Z",
-    "sent": 5,
+    "at": "2026-11-28T21:06:04.595Z",
+    "sent": 18,
     "stored": 0,
     "keptHarvested": false,
     "prunedKeys": [
@@ -945,7 +729,20 @@
       "2026-11-27|al qadsiah|al fayha",
       "2026-11-27|al ittihad|neom sc",
       "2026-11-27|columbus crew|inter miami cf",
-      "2026-11-27|real salt lake|vancouver whitecaps"
+      "2026-11-27|real salt lake|vancouver whitecaps",
+      "2026-11-28|al hazem|al nassr",
+      "2026-11-28|young africans|mc alger",
+      "2026-11-28|frosinone|parma",
+      "2026-11-28|al ettifaq|al hilal",
+      "2026-11-28|manchester united|brentford",
+      "2026-11-28|arouca|rio ave",
+      "2026-11-28|moreirense|santa clara",
+      "2026-11-28|excelsior|telstar",
+      "2026-11-28|zamalek|club africain",
+      "2026-11-28|angers|lens",
+      "2026-11-28|torino|lazio",
+      "2026-11-28|vfb stuttgart|eintracht frankfurt",
+      "2026-11-28|charlotte fc|chicago fire fc"
     ]
   },
   "verifiedStored": {

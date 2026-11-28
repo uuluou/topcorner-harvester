@@ -243,7 +243,8 @@
     "2026-11-28|real madrid|alaves": "https://www.flashscore.com/match/football/alaves-hxt57t2q/real-madrid-W8mj7MDD/?mid=KvqfbGTO",
     "2026-11-28|sc cambuur|sparta rotterdam": "https://www.flashscore.com/match/football/cambuur-QRyYgO7J/sparta-rotterdam-KK4FaFV3/?mid=K4Mlw8WO",
     "2026-11-28|philadelphia union|new england revolution": "https://www.flashscore.com/match/football/new-england-revolution-tr3oe8I8/philadelphia-union-Szrwix67/?mid=Y7d1Vmmo",
-    "2026-11-28|fc cincinnati|nashville sc": "https://www.flashscore.com/match/football/fc-cincinnati-8btog05R/nashville-sc-84yIDQMe/?mid=Qe0wTBn2"
+    "2026-11-28|fc cincinnati|nashville sc": "https://www.flashscore.com/match/football/fc-cincinnati-8btog05R/nashville-sc-84yIDQMe/?mid=Qe0wTBn2",
+    "2026-11-27|real salt lake|vancouver whitecaps": "https://www.flashscore.com/match/football/real-salt-lake-W0ealpQl/vancouver-whitecaps-K2dlua5N/?mid=nRpeykcC"
   },
   "harvested": [
     "2026-10-26|paris saint germain|lyon",
@@ -404,7 +405,7 @@
     "2026-11-27|brest|paris fc",
     "2026-11-27|levante|racing santander"
   ],
-  "lastRun": "2026-11-28T04:17:58.692Z",
+  "lastRun": "2026-11-28T13:03:37.950Z",
   "pending": [
     {
       "date": "2026-11-27",
@@ -437,14 +438,6 @@
           "c d nacional"
         ]
       }
-    },
-    {
-      "date": "2026-11-28",
-      "home": "Al Hazem",
-      "away": "Al Nassr",
-      "league": "ksa.1",
-      "leagueName": "Saudi Pro League",
-      "reason": "odds page yielded no 1X2 table"
     },
     {
       "date": "2026-11-28",
@@ -943,11 +936,17 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-11-28T04:18:00.544Z",
-    "sent": 8,
-    "stored": 8,
-    "keptHarvested": true,
-    "prunedKeys": []
+    "at": "2026-11-28T13:03:38.218Z",
+    "sent": 5,
+    "stored": 0,
+    "keptHarvested": false,
+    "prunedKeys": [
+      "2026-11-27|al kholood|al khaleej",
+      "2026-11-27|al qadsiah|al fayha",
+      "2026-11-27|al ittihad|neom sc",
+      "2026-11-27|columbus crew|inter miami cf",
+      "2026-11-27|real salt lake|vancouver whitecaps"
+    ]
   },
   "verifiedStored": {
     "2026-10-29|al khaleej|al hazem": true,

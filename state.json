@@ -261,7 +261,8 @@
     "2026-11-29|como|juventus": "https://www.flashscore.com/match/football/como-ttyLthOA/juventus-C06aJvIB/?mid=nwHinxcM",
     "2026-11-29|lyon|as monaco": "https://www.flashscore.com/match/football/lyon-2akflumR/monaco-2PIvr8o4/?mid=S2PndPnL",
     "2026-11-29|real sociedad|sevilla": "https://www.flashscore.com/match/football/real-sociedad-jNvak2f3/sevilla-h8oAv4Ts/?mid=lfJ3IJEt",
-    "2026-11-29|fc porto|sporting cp": "https://www.flashscore.com/match/football/fc-porto-S2NmScGp/sporting-cp-tljXuHBC/?mid=U103og9U"
+    "2026-11-29|fc porto|sporting cp": "https://www.flashscore.com/match/football/fc-porto-S2NmScGp/sporting-cp-tljXuHBC/?mid=U103og9U",
+    "2026-11-28|portland timbers|fc dallas": "https://www.flashscore.com/match/football/fc-dallas-4GtbI4Q1/portland-timbers-bm8usLzB/?mid=CAyc8x3n"
   },
   "harvested": [
     "2026-10-26|paris saint germain|lyon",
@@ -438,9 +439,10 @@
     "2026-11-28|nice|troyes",
     "2026-11-28|real madrid|alaves",
     "2026-11-28|sc cambuur|sparta rotterdam",
-    "2026-11-28|philadelphia union|new england revolution"
+    "2026-11-28|philadelphia union|new england revolution",
+    "2026-11-28|fc cincinnati|nashville sc"
   ],
-  "lastRun": "2026-11-29T02:05:44.252Z",
+  "lastRun": "2026-11-29T09:37:31.128Z",
   "pending": [
     {
       "date": "2026-11-28",
@@ -715,6 +717,23 @@
         ],
         "away": [
           "estrela"
+        ]
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "home": "LAFC",
+      "away": "St. Louis CITY SC",
+      "league": "usa.1",
+      "leagueName": "MLS",
+      "reason": "no flashscore url (mapping + discovery missed)",
+      "tried": {
+        "home": [
+          "lafc"
+        ],
+        "away": [
+          "st louis city sc",
+          "st louis city"
         ]
       }
     },
@@ -1085,9 +1104,9 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-11-29T02:05:49.841Z",
-    "sent": 20,
-    "stored": 20,
+    "at": "2026-11-29T09:37:32.227Z",
+    "sent": 4,
+    "stored": 4,
     "keptHarvested": true,
     "prunedKeys": []
   },
@@ -1263,33 +1282,18 @@
     "2026-11-28|nice|troyes": true,
     "2026-11-28|real madrid|alaves": true,
     "2026-11-28|sc cambuur|sparta rotterdam": true,
-    "2026-11-28|philadelphia union|new england revolution": true
+    "2026-11-28|philadelphia union|new england revolution": true,
+    "2026-11-28|fc cincinnati|nashville sc": true
   },
   "lastVerify": {
-    "at": "2026-11-29T02:06:42.957Z",
+    "at": "2026-11-29T09:37:35.219Z",
     "verified": [
-      "2026-11-28|young africans|mc alger",
-      "2026-11-28|frosinone|parma",
-      "2026-11-28|manchester united|brentford",
-      "2026-11-28|arouca|rio ave",
-      "2026-11-28|moreirense|santa clara",
-      "2026-11-28|excelsior|telstar",
-      "2026-11-28|zamalek|club africain",
-      "2026-11-28|angers|lens",
-      "2026-11-28|torino|lazio",
-      "2026-11-28|vfb stuttgart|eintracht frankfurt",
-      "2026-11-28|charlotte fc|chicago fire fc",
-      "2026-11-28|houston dynamo fc|san jose earthquakes",
-      "2026-11-28|le havre ac|strasbourg",
-      "2026-11-28|le mans|lille",
-      "2026-11-28|nice|troyes",
-      "2026-11-28|real madrid|alaves",
-      "2026-11-28|sc cambuur|sparta rotterdam",
-      "2026-11-28|philadelphia union|new england revolution"
+      "2026-11-28|fc cincinnati|nashville sc"
     ],
     "failed": {
       "2026-11-28|al hazem|al nassr": "not stored",
-      "2026-11-28|al ettifaq|al hilal": "not stored"
+      "2026-11-28|al ettifaq|al hilal": "not stored",
+      "2026-11-28|portland timbers|fc dallas": "not stored"
     }
   }
 }

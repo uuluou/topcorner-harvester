@@ -464,219 +464,111 @@
     "2026-11-29|fc porto|sporting cp",
     "2026-11-30|lecce|atalanta",
     "2026-11-30|cagliari|ac milan",
-    "2026-11-30|espanyol|getafe"
+    "2026-11-30|espanyol|getafe",
+    "2026-11-30|benfica|fc famalicao",
+    "2026-11-30|casa pia|braga"
   ],
-  "lastRun": "2026-11-30T22:16:45.681Z",
+  "lastRun": "2026-12-01T11:00:36.151Z",
   "pending": [
     {
-      "date": "2026-11-29",
-      "home": "ADO Den Haag",
-      "away": "FC Utrecht",
-      "league": "ned.1",
-      "leagueName": "Dutch Eredivisie",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "ado den haag"
-        ],
-        "away": [
-          "fc utrecht",
-          "utrecht"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "home": "Feyenoord Rotterdam",
-      "away": "Ajax Amsterdam",
-      "league": "ned.1",
-      "leagueName": "Dutch Eredivisie",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "feyenoord rotterdam"
-        ],
-        "away": [
-          "ajax amsterdam"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "home": "Fortuna Sittard",
-      "away": "Heerenveen",
-      "league": "ned.1",
-      "leagueName": "Dutch Eredivisie",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "fortuna sittard"
-        ],
-        "away": [
-          "heerenveen"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "home": "AJ Auxerre",
-      "away": "Marseille",
-      "league": "fra.1",
-      "leagueName": "French Ligue 1",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "aj auxerre"
-        ],
-        "away": [
-          "marseille"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "home": "Brighton & Hove Albion",
-      "away": "Newcastle United",
+      "date": "2026-12-01",
+      "home": "Coventry City",
+      "away": "Ipswich Town",
       "league": "eng.1",
       "leagueName": "English Premier League",
-      "reason": "no flashscore url (mapping + discovery missed)",
+      "reason": "no flashscore url for odds",
       "tried": {
         "home": [
-          "brighton hove albion"
+          "coventry city"
         ],
         "away": [
-          "newcastle united"
+          "ipswich town"
         ]
       }
     },
     {
-      "date": "2026-11-29",
-      "home": "Fulham",
-      "away": "AFC Bournemouth",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
+      "date": "2026-12-02",
+      "home": "Inter Miami CF",
+      "away": "Columbus Crew",
+      "league": "usa.1",
+      "leagueName": "MLS",
       "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
-          "fulham"
+          "inter miami cf",
+          "inter miami"
         ],
         "away": [
-          "afc bournemouth"
+          "columbus crew"
         ]
       }
     },
     {
-      "date": "2026-11-29",
-      "home": "Deportivo",
-      "away": "Barcelona",
-      "league": "esp.1",
-      "leagueName": "Spanish LALIGA",
+      "date": "2026-12-02",
+      "home": "Chicago Fire FC",
+      "away": "Charlotte FC",
+      "league": "usa.1",
+      "leagueName": "MLS",
       "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
-          "deportivo"
+          "chicago fire fc",
+          "chicago fire"
         ],
         "away": [
-          "barcelona"
+          "charlotte fc",
+          "charlotte"
         ]
       }
     },
     {
-      "date": "2026-11-29",
-      "home": "PEC Zwolle",
-      "away": "AZ Alkmaar",
-      "league": "ned.1",
-      "leagueName": "Dutch Eredivisie",
+      "date": "2026-12-02",
+      "home": "FC Dallas",
+      "away": "Portland Timbers",
+      "league": "usa.1",
+      "leagueName": "MLS",
       "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
-          "pec zwolle"
+          "fc dallas",
+          "dallas"
         ],
         "away": [
-          "az alkmaar"
+          "portland timbers"
         ]
       }
     },
     {
-      "date": "2026-11-29",
-      "home": "Petro de Luanda",
-      "away": "FC Nouadhibou",
-      "league": "caf.champions",
-      "leagueName": "CAF Champions League",
+      "date": "2026-12-02",
+      "home": "Nashville SC",
+      "away": "FC Cincinnati",
+      "league": "usa.1",
+      "leagueName": "MLS",
       "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
-          "petro de luanda"
+          "nashville sc",
+          "nashville"
         ],
         "away": [
-          "fc nouadhibou",
-          "nouadhibou"
+          "fc cincinnati",
+          "cincinnati"
         ]
       }
     },
     {
-      "date": "2026-11-29",
-      "home": "Toulouse",
-      "away": "Stade Rennais",
-      "league": "fra.1",
-      "leagueName": "French Ligue 1",
+      "date": "2026-12-02",
+      "home": "Vancouver Whitecaps",
+      "away": "Real Salt Lake",
+      "league": "usa.1",
+      "leagueName": "MLS",
       "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
-          "toulouse"
+          "vancouver whitecaps"
         ],
         "away": [
-          "stade rennais"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "home": "TSG Hoffenheim",
-      "away": "FC Augsburg",
-      "league": "ger.1",
-      "leagueName": "German Bundesliga",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "tsg hoffenheim"
-        ],
-        "away": [
-          "fc augsburg",
-          "augsburg"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "home": "Borussia Dortmund",
-      "away": "Bayer Leverkusen",
-      "league": "ger.1",
-      "leagueName": "German Bundesliga",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "borussia dortmund"
-        ],
-        "away": [
-          "bayer leverkusen"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "home": "NEC Nijmegen",
-      "away": "FC Twente",
-      "league": "ned.1",
-      "leagueName": "Dutch Eredivisie",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "nec nijmegen"
-        ],
-        "away": [
-          "fc twente",
-          "twente"
+          "real salt lake"
         ]
       }
     }
@@ -699,9 +591,9 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-11-30T22:16:46.949Z",
-    "sent": 3,
-    "stored": 3,
+    "at": "2026-12-01T11:00:36.877Z",
+    "sent": 2,
+    "stored": 2,
     "keptHarvested": true,
     "prunedKeys": []
   },
@@ -897,14 +789,15 @@
     "2026-11-29|fc porto|sporting cp": true,
     "2026-11-30|lecce|atalanta": true,
     "2026-11-30|cagliari|ac milan": true,
-    "2026-11-30|espanyol|getafe": true
+    "2026-11-30|espanyol|getafe": true,
+    "2026-11-30|benfica|fc famalicao": true,
+    "2026-11-30|casa pia|braga": true
   },
   "lastVerify": {
-    "at": "2026-11-30T22:16:49.248Z",
+    "at": "2026-12-01T11:00:38.333Z",
     "verified": [
-      "2026-11-30|lecce|atalanta",
-      "2026-11-30|cagliari|ac milan",
-      "2026-11-30|espanyol|getafe"
+      "2026-11-30|benfica|fc famalicao",
+      "2026-11-30|casa pia|braga"
     ],
     "failed": {}
   }

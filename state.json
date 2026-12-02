@@ -267,7 +267,14 @@
     "2026-11-30|cagliari|ac milan": "https://www.flashscore.com/match/football/ac-milan-8Sa8HInO/cagliari-SCGVmKHb/?mid=vDDqlbS9",
     "2026-11-30|espanyol|getafe": "https://www.flashscore.com/match/football/espanyol-QFfPdh1J/getafe-dboeiWOt/?mid=WzvW3Kam",
     "2026-11-30|benfica|fc famalicao": "https://www.flashscore.com/match/football/benfica-zBkyuyRI/famalicao-ABBgitC3/?mid=IcuD5dfn",
-    "2026-11-30|casa pia|braga": "https://www.flashscore.com/match/football/braga-dpUer7ht/casa-pia-QFHt9Zgs/?mid=8WsYhJAt"
+    "2026-11-30|casa pia|braga": "https://www.flashscore.com/match/football/braga-dpUer7ht/casa-pia-QFHt9Zgs/?mid=8WsYhJAt",
+    "2026-12-02|real sociedad|real madrid": "https://www.flashscore.com/match/football/real-madrid-W8mj7MDD/real-sociedad-jNvak2f3/?mid=SYXHE5ln",
+    "2026-12-02|chelsea|crystal palace": "https://www.flashscore.com/match/football/chelsea-4fGZN2oK/crystal-palace-AovF1Mia/?mid=WQYaD8uH",
+    "2026-12-02|hull city|nottingham forest": "https://www.flashscore.com/match/football/hull-city-S66R0t75/nottingham-UsushcZr/",
+    "2026-12-02|liverpool|sunderland": "https://www.flashscore.com/match/football/liverpool-lId4TMwf/sunderland-WSzc94ws/?mid=2TFPTTPc",
+    "2026-12-02|aston villa|everton": "https://www.flashscore.com/match/football/aston-villa-W00wmLO0/everton-KluSTr9s/?mid=vaQbgmlo",
+    "2026-12-02|brentford|arsenal": "https://www.flashscore.com/match/football/arsenal-hA1Zm19f/brentford-xYe7DwID/?mid=vJGhFUA4",
+    "2026-12-02|barcelona|atletico madrid": "https://www.flashscore.com/match/football/atl-madrid-jaarqpLQ/barcelona-SKbpVP5K/"
   },
   "harvested": [
     "2026-10-26|paris saint germain|lyon",
@@ -468,7 +475,7 @@
     "2026-11-30|benfica|fc famalicao",
     "2026-11-30|casa pia|braga"
   ],
-  "lastRun": "2026-12-01T11:00:36.151Z",
+  "lastRun": "2026-12-02T08:47:37.901Z",
   "pending": [
     {
       "date": "2026-12-01",
@@ -476,13 +483,133 @@
       "away": "Ipswich Town",
       "league": "eng.1",
       "leagueName": "English Premier League",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "coventry city"
         ],
         "away": [
           "ipswich town"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "league": "esp.1",
+      "leagueName": "Spanish LALIGA",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-02",
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-02",
+      "home": "Hull City",
+      "away": "Nottingham Forest",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-02",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-02",
+      "home": "Manchester City",
+      "away": "Leeds United",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "manchester city"
+        ],
+        "away": [
+          "leeds united"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "home": "AFC Bournemouth",
+      "away": "Brighton & Hove Albion",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "afc bournemouth"
+        ],
+        "away": [
+          "brighton hove albion"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "home": "Aston Villa",
+      "away": "Everton",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-02",
+      "home": "Brentford",
+      "away": "Arsenal",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-02",
+      "home": "Newcastle United",
+      "away": "Manchester United",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "newcastle united"
+        ],
+        "away": [
+          "manchester united"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "home": "Barcelona",
+      "away": "Atlético Madrid",
+      "league": "esp.1",
+      "leagueName": "Spanish LALIGA",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-02",
+      "home": "New England Revolution",
+      "away": "Philadelphia Union",
+      "league": "usa.1",
+      "leagueName": "MLS",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "new england revolution"
+        ],
+        "away": [
+          "philadelphia union"
         ]
       }
     },
@@ -558,6 +685,23 @@
     },
     {
       "date": "2026-12-02",
+      "home": "St. Louis CITY SC",
+      "away": "LAFC",
+      "league": "usa.1",
+      "leagueName": "MLS",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "st louis city sc",
+          "st louis city"
+        ],
+        "away": [
+          "lafc"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-02",
       "home": "Vancouver Whitecaps",
       "away": "Real Salt Lake",
       "league": "usa.1",
@@ -569,6 +713,23 @@
         ],
         "away": [
           "real salt lake"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "home": "San Jose Earthquakes",
+      "away": "Houston Dynamo FC",
+      "league": "usa.1",
+      "leagueName": "MLS",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "san jose earthquakes"
+        ],
+        "away": [
+          "houston dynamo fc",
+          "houston dynamo"
         ]
       }
     }

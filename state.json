@@ -494,9 +494,11 @@
     "2026-12-02|aston villa|everton",
     "2026-12-02|brentford|arsenal",
     "2026-12-03|al shabab|al ettifaq",
-    "2026-12-03|al hilal|al diriyah"
+    "2026-12-03|al hilal|al diriyah",
+    "2026-12-04|neom sc|al kholood",
+    "2026-12-04|al khaleej|al ittihad"
   ],
-  "lastRun": "2026-12-04T07:20:21.115Z",
+  "lastRun": "2026-12-04T16:09:03.138Z",
   "pending": [
     {
       "date": "2026-12-03",
@@ -513,30 +515,6 @@
           "abha"
         ]
       }
-    },
-    {
-      "date": "2026-12-04",
-      "home": "Neom SC",
-      "away": "Al Kholood",
-      "league": "ksa.1",
-      "leagueName": "Saudi Pro League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-04",
-      "home": "Al Khaleej",
-      "away": "Al Ittihad",
-      "league": "ksa.1",
-      "leagueName": "Saudi Pro League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-04",
-      "home": "Al Ahli",
-      "away": "Al Faisaly",
-      "league": "ksa.1",
-      "leagueName": "Saudi Pro League",
-      "reason": "odds page yielded no 1X2 table"
     },
     {
       "date": "2026-12-04",
@@ -638,7 +616,7 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-04T07:20:22.019Z",
+    "at": "2026-12-04T16:09:03.892Z",
     "sent": 2,
     "stored": 2,
     "keptHarvested": true,
@@ -845,13 +823,15 @@
     "2026-12-02|aston villa|everton": true,
     "2026-12-02|brentford|arsenal": true,
     "2026-12-03|al shabab|al ettifaq": true,
-    "2026-12-03|al hilal|al diriyah": true
+    "2026-12-03|al hilal|al diriyah": true,
+    "2026-12-04|neom sc|al kholood": true,
+    "2026-12-04|al khaleej|al ittihad": true
   },
   "lastVerify": {
-    "at": "2026-12-04T07:20:24.758Z",
+    "at": "2026-12-04T16:09:05.626Z",
     "verified": [
-      "2026-12-03|al shabab|al ettifaq",
-      "2026-12-03|al hilal|al diriyah"
+      "2026-12-04|neom sc|al kholood",
+      "2026-12-04|al khaleej|al ittihad"
     ],
     "failed": {}
   }

@@ -279,7 +279,16 @@
     "2026-12-02|san jose earthquakes|houston dynamo fc": "https://www.flashscore.com/match/football/houston-dynamo-2i4sdl32/san-jose-earthquakes-x05z14ue/?mid=Yk1nIIdR",
     "2026-12-03|al shabab|al ettifaq": "https://www.flashscore.com/match/football/al-ettifaq-fc-ncrXAWGn/al-shabab-Gzqmz0ya/?mid=MygC8MtC",
     "2026-12-03|al hilal|al diriyah": "https://www.flashscore.com/match/football/al-diriyah-URqHJiim/al-hilal-hxxcePl9/?mid=SfBwCem4",
-    "2026-12-03|tottenham hotspur|fulham": "https://www.flashscore.com/match/football/fulham-69ZiU2Om/tottenham-UDg08Ohm/"
+    "2026-12-03|tottenham hotspur|fulham": "https://www.flashscore.com/match/football/fulham-69ZiU2Om/tottenham-UDg08Ohm/",
+    "2026-12-04|neom sc|al kholood": "https://www.flashscore.com/match/football/al-kholood-Mqs1WbFK/neom-sc-SOrkawEs/?mid=bLAWeqc6",
+    "2026-12-04|al khaleej|al ittihad": "https://www.flashscore.com/match/football/al-ittihad-QmsyAjWh/al-khaleej-UanWW9fq/?mid=hOFqjEQp",
+    "2026-12-04|al ahli|al faisaly": "https://www.flashscore.com/match/football/al-ahli-sc-0MHmoCY0/al-faisaly-AsIgIB3d/?mid=Cr1QHQJP",
+    "2026-12-04|al nassr|al qadsiah": "https://www.flashscore.com/match/football/al-nassr-h4I89ZuE/al-qadsiah-tvQZtrTd/?mid=KU7VDHIi",
+    "2026-12-04|telstar|fc groningen": "https://www.flashscore.com/match/football/groningen-MBUGcjb9/telstar-Aw0qTPat/?mid=nV0g660B",
+    "2026-12-04|mc alger|zamalek": "https://www.flashscore.com/match/football/mc-alger-tnY2Lfcp/zamalek-Qk0VR4IS/?mid=UH4bs0EE",
+    "2026-12-04|bologna|as roma": "https://www.flashscore.com/match/football/as-roma-zVqqL0ma/bologna-0M9xNN8N/?mid=6JLye6uf",
+    "2026-12-04|alaves|espanyol": "https://www.flashscore.com/match/football/alaves-hxt57t2q/espanyol-QFfPdh1J/?mid=UXKJEyE5",
+    "2026-12-04|sporting cp|maritimo": "https://www.flashscore.com/match/football/maritimo-noguvetP/sporting-cp-tljXuHBC/?mid=v9iZHQq9"
   },
   "harvested": [
     "2026-10-26|paris saint germain|lyon",
@@ -483,90 +492,19 @@
     "2026-12-02|chelsea|crystal palace",
     "2026-12-02|liverpool|sunderland",
     "2026-12-02|aston villa|everton",
-    "2026-12-02|brentford|arsenal"
+    "2026-12-02|brentford|arsenal",
+    "2026-12-03|al shabab|al ettifaq",
+    "2026-12-03|al hilal|al diriyah"
   ],
-  "lastRun": "2026-12-03T10:51:06.262Z",
+  "lastRun": "2026-12-04T07:20:21.115Z",
   "pending": [
-    {
-      "date": "2026-12-02",
-      "home": "Manchester City",
-      "away": "Leeds United",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "manchester city"
-        ],
-        "away": [
-          "leeds united"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "home": "AFC Bournemouth",
-      "away": "Brighton & Hove Albion",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "afc bournemouth"
-        ],
-        "away": [
-          "brighton hove albion"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "home": "Newcastle United",
-      "away": "Manchester United",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "newcastle united"
-        ],
-        "away": [
-          "manchester united"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "home": "St. Louis CITY SC",
-      "away": "LAFC",
-      "league": "usa.1",
-      "leagueName": "MLS",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "st louis city sc",
-          "st louis city"
-        ],
-        "away": [
-          "lafc"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "home": "Al Shabab",
-      "away": "Al Ettifaq",
-      "league": "ksa.1",
-      "leagueName": "Saudi Pro League",
-      "reason": "odds page yielded no 1X2 table"
-    },
     {
       "date": "2026-12-03",
       "home": "Al Taawoun",
       "away": "Abha",
       "league": "ksa.1",
       "leagueName": "Saudi Pro League",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "al taawoun"
@@ -577,19 +515,108 @@
       }
     },
     {
-      "date": "2026-12-03",
-      "home": "Al Hilal",
-      "away": "Al Diriyah",
+      "date": "2026-12-04",
+      "home": "Neom SC",
+      "away": "Al Kholood",
       "league": "ksa.1",
       "leagueName": "Saudi Pro League",
       "reason": "odds page yielded no 1X2 table"
     },
     {
-      "date": "2026-12-03",
-      "home": "Tottenham Hotspur",
-      "away": "Fulham",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
+      "date": "2026-12-04",
+      "home": "Al Khaleej",
+      "away": "Al Ittihad",
+      "league": "ksa.1",
+      "leagueName": "Saudi Pro League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-04",
+      "home": "Al Ahli",
+      "away": "Al Faisaly",
+      "league": "ksa.1",
+      "leagueName": "Saudi Pro League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-04",
+      "home": "Al Nassr",
+      "away": "Al Qadsiah",
+      "league": "ksa.1",
+      "leagueName": "Saudi Pro League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-04",
+      "home": "Telstar",
+      "away": "FC Groningen",
+      "league": "ned.1",
+      "leagueName": "Dutch Eredivisie",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-04",
+      "home": "MC Alger",
+      "away": "Zamalek",
+      "league": "caf.champions",
+      "leagueName": "CAF Champions League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-04",
+      "home": "Bayern Munich",
+      "away": "SC Paderborn 07",
+      "league": "ger.1",
+      "leagueName": "German Bundesliga",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "bayern munich"
+        ],
+        "away": [
+          "sc paderborn 07",
+          "paderborn 07"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "home": "Bologna",
+      "away": "AS Roma",
+      "league": "ita.1",
+      "leagueName": "Italian Serie A",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-04",
+      "home": "Toulouse",
+      "away": "Paris Saint-Germain",
+      "league": "fra.1",
+      "leagueName": "French Ligue 1",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "toulouse"
+        ],
+        "away": [
+          "paris saint germain"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "home": "Alavés",
+      "away": "Espanyol",
+      "league": "esp.1",
+      "leagueName": "Spanish LALIGA",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-04",
+      "home": "Sporting CP",
+      "away": "Maritimo",
+      "league": "por.1",
+      "leagueName": "Portuguese Primeira Liga",
       "reason": "odds page yielded no 1X2 table"
     }
   ],
@@ -611,9 +638,9 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-03T10:51:07.939Z",
-    "sent": 7,
-    "stored": 7,
+    "at": "2026-12-04T07:20:22.019Z",
+    "sent": 2,
+    "stored": 2,
     "keptHarvested": true,
     "prunedKeys": []
   },
@@ -816,20 +843,16 @@
     "2026-12-02|chelsea|crystal palace": true,
     "2026-12-02|liverpool|sunderland": true,
     "2026-12-02|aston villa|everton": true,
-    "2026-12-02|brentford|arsenal": true
+    "2026-12-02|brentford|arsenal": true,
+    "2026-12-03|al shabab|al ettifaq": true,
+    "2026-12-03|al hilal|al diriyah": true
   },
   "lastVerify": {
-    "at": "2026-12-03T10:51:16.242Z",
+    "at": "2026-12-04T07:20:24.758Z",
     "verified": [
-      "2026-12-02|real sociedad|real madrid",
-      "2026-12-02|chelsea|crystal palace",
-      "2026-12-02|liverpool|sunderland",
-      "2026-12-02|aston villa|everton",
-      "2026-12-02|brentford|arsenal"
+      "2026-12-03|al shabab|al ettifaq",
+      "2026-12-03|al hilal|al diriyah"
     ],
-    "failed": {
-      "2026-12-02|new england revolution|philadelphia union": "not stored",
-      "2026-12-02|san jose earthquakes|houston dynamo fc": "not stored"
-    }
+    "failed": {}
   }
 }

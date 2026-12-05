@@ -294,7 +294,20 @@
     "2026-12-05|santa clara|fc porto": "https://www.flashscore.com/match/football/fc-porto-S2NmScGp/santa-clara-YmQyLBJf/",
     "2026-12-05|napoli|lecce": "https://www.flashscore.com/match/football/lecce-G8lYsMgU/napoli-69Dxbc61/",
     "2026-12-05|brentford|manchester city": "https://www.flashscore.com/match/football/brentford-xYe7DwID/manchester-city-Wtn9Stg0/",
-    "2026-12-05|barcelona|celta vigo": "https://www.flashscore.com/match/football/barcelona-SKbpVP5K/celta-vigo-8pvUZFhf/"
+    "2026-12-05|barcelona|celta vigo": "https://www.flashscore.com/match/football/barcelona-SKbpVP5K/celta-vigo-8pvUZFhf/",
+    "2026-12-05|al fayha|al fateh": "https://www.flashscore.com/match/football/al-fateh-OIDqIbjd/al-fayha-Meknfpi2/?mid=Gvj4ArCa",
+    "2026-12-05|monza|como": "https://www.flashscore.com/match/football/como-ttyLthOA/monza-4YSMlwj7/?mid=z10X31OO",
+    "2026-12-05|rb leipzig|mainz": "https://www.flashscore.com/match/football/mainz-EuakNmc1/rb-leipzig-KbS1suSm/?mid=OGa0CdQ6",
+    "2026-12-05|al riyadh|al hazem": "https://www.flashscore.com/match/football/al-hazem-rass-YZFeqj3D/al-riyadh-l6Iu2w06/?mid=px9vfNRI",
+    "2026-12-05|rayo vallecano|levante": "https://www.flashscore.com/match/football/levante-G8FL0ShI/rayo-vallecano-8bcjFy6O/?mid=IBrv7pCd",
+    "2026-12-05|club africain|young africans": "https://www.flashscore.com/match/football/club-africain-C2lt6Igm/young-africans-dMbOiRbT/?mid=fNtJB2PM",
+    "2026-12-05|villarreal|real sociedad": "https://www.flashscore.com/match/football/real-sociedad-jNvak2f3/villarreal-lUatW5jE/?mid=IVYXSRYF",
+    "2026-12-05|eintracht frankfurt|werder bremen": "https://www.flashscore.com/match/football/eintracht-frankfurt-8vndvXTk/werder-bremen-Ig1f1fy3/?mid=v1ePSHAm",
+    "2026-12-05|as monaco|angers": "https://www.flashscore.com/match/football/angers-SAlF91iL/monaco-2PIvr8o4/?mid=dnT7lYpC",
+    "2026-12-05|lens|le havre ac": "https://www.flashscore.com/match/football/le-havre-CIEe04GT/lens-IBmris38/?mid=WI4KAO1E",
+    "2026-12-05|paris fc|le mans": "https://www.flashscore.com/match/football/le-mans-ER0NeOOp/paris-fc-0OEHEprs/?mid=4CWFnCFO",
+    "2026-12-05|strasbourg|lorient": "https://www.flashscore.com/match/football/lorient-jgNAYRGi/strasbourg-nP6UzIU1/?mid=QL9X4gVh",
+    "2026-12-05|braga|arouca": "https://www.flashscore.com/match/football/arouca-fJqfm7CG/braga-dpUer7ht/?mid=2XV6fWoo"
   },
   "harvested": [
     "2026-10-26|paris saint germain|lyon",
@@ -502,9 +515,16 @@
     "2026-12-03|al shabab|al ettifaq",
     "2026-12-03|al hilal|al diriyah",
     "2026-12-04|neom sc|al kholood",
-    "2026-12-04|al khaleej|al ittihad"
+    "2026-12-04|al khaleej|al ittihad",
+    "2026-12-04|al ahli|al faisaly",
+    "2026-12-04|al nassr|al qadsiah",
+    "2026-12-04|telstar|fc groningen",
+    "2026-12-04|mc alger|zamalek",
+    "2026-12-04|bologna|as roma",
+    "2026-12-04|alaves|espanyol",
+    "2026-12-04|sporting cp|maritimo"
   ],
-  "lastRun": "2026-12-04T23:22:12.785Z",
+  "lastRun": "2026-12-05T04:39:24.289Z",
   "pending": [
     {
       "date": "2026-12-04",
@@ -545,15 +565,7 @@
       "away": "Al Fateh",
       "league": "ksa.1",
       "leagueName": "Saudi Pro League",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "al fayha"
-        ],
-        "away": [
-          "al fateh"
-        ]
-      }
+      "reason": "odds page yielded no 1X2 table"
     },
     {
       "date": "2026-12-05",
@@ -601,15 +613,7 @@
       "away": "Como",
       "league": "ita.1",
       "leagueName": "Italian Serie A",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "monza"
-        ],
-        "away": [
-          "como"
-        ]
-      }
+      "reason": "odds page yielded no 1X2 table"
     },
     {
       "date": "2026-12-05",
@@ -667,15 +671,7 @@
       "away": "Mainz",
       "league": "ger.1",
       "leagueName": "German Bundesliga",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "rb leipzig"
-        ],
-        "away": [
-          "mainz"
-        ]
-      }
+      "reason": "odds page yielded no 1X2 table"
     },
     {
       "date": "2026-12-05",
@@ -700,15 +696,7 @@
       "away": "Al Hazem",
       "league": "ksa.1",
       "leagueName": "Saudi Pro League",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "al riyadh"
-        ],
-        "away": [
-          "al hazem"
-        ]
-      }
+      "reason": "odds page yielded no 1X2 table"
     },
     {
       "date": "2026-12-05",
@@ -772,15 +760,7 @@
       "away": "Levante",
       "league": "esp.1",
       "leagueName": "Spanish LALIGA",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "rayo vallecano"
-        ],
-        "away": [
-          "levante"
-        ]
-      }
+      "reason": "odds page yielded no 1X2 table"
     },
     {
       "date": "2026-12-05",
@@ -820,15 +800,7 @@
       "away": "Young Africans",
       "league": "caf.champions",
       "leagueName": "CAF Champions League",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "club africain"
-        ],
-        "away": [
-          "young africans"
-        ]
-      }
+      "reason": "odds page yielded no 1X2 table"
     },
     {
       "date": "2026-12-05",
@@ -884,15 +856,7 @@
       "away": "Real Sociedad",
       "league": "esp.1",
       "leagueName": "Spanish LALIGA",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "villarreal"
-        ],
-        "away": [
-          "real sociedad"
-        ]
-      }
+      "reason": "odds page yielded no 1X2 table"
     },
     {
       "date": "2026-12-05",
@@ -900,15 +864,7 @@
       "away": "Werder Bremen",
       "league": "ger.1",
       "leagueName": "German Bundesliga",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "eintracht frankfurt"
-        ],
-        "away": [
-          "werder bremen"
-        ]
-      }
+      "reason": "odds page yielded no 1X2 table"
     },
     {
       "date": "2026-12-05",
@@ -980,16 +936,7 @@
       "away": "Angers",
       "league": "fra.1",
       "leagueName": "French Ligue 1",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "as monaco",
-          "monaco"
-        ],
-        "away": [
-          "angers"
-        ]
-      }
+      "reason": "odds page yielded no 1X2 table"
     },
     {
       "date": "2026-12-05",
@@ -997,16 +944,7 @@
       "away": "Le Havre AC",
       "league": "fra.1",
       "leagueName": "French Ligue 1",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "lens"
-        ],
-        "away": [
-          "le havre ac",
-          "le havre"
-        ]
-      }
+      "reason": "odds page yielded no 1X2 table"
     },
     {
       "date": "2026-12-05",
@@ -1014,16 +952,7 @@
       "away": "Le Mans",
       "league": "fra.1",
       "leagueName": "French Ligue 1",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "paris fc",
-          "paris"
-        ],
-        "away": [
-          "le mans"
-        ]
-      }
+      "reason": "odds page yielded no 1X2 table"
     },
     {
       "date": "2026-12-05",
@@ -1031,15 +960,7 @@
       "away": "Lorient",
       "league": "fra.1",
       "leagueName": "French Ligue 1",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "strasbourg"
-        ],
-        "away": [
-          "lorient"
-        ]
-      }
+      "reason": "odds page yielded no 1X2 table"
     },
     {
       "date": "2026-12-05",
@@ -1079,15 +1000,7 @@
       "away": "Arouca",
       "league": "por.1",
       "leagueName": "Portuguese Primeira Liga",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "braga"
-        ],
-        "away": [
-          "arouca"
-        ]
-      }
+      "reason": "odds page yielded no 1X2 table"
     },
     {
       "date": "2026-12-05",
@@ -1124,19 +1037,11 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-04T23:22:13.119Z",
+    "at": "2026-12-05T04:39:26.286Z",
     "sent": 7,
-    "stored": 0,
-    "keptHarvested": false,
-    "prunedKeys": [
-      "2026-12-04|al ahli|al faisaly",
-      "2026-12-04|al nassr|al qadsiah",
-      "2026-12-04|telstar|fc groningen",
-      "2026-12-04|mc alger|zamalek",
-      "2026-12-04|bologna|as roma",
-      "2026-12-04|alaves|espanyol",
-      "2026-12-04|sporting cp|maritimo"
-    ]
+    "stored": 7,
+    "keptHarvested": true,
+    "prunedKeys": []
   },
   "verifiedStored": {
     "2026-10-29|al khaleej|al hazem": true,
@@ -1341,13 +1246,25 @@
     "2026-12-03|al shabab|al ettifaq": true,
     "2026-12-03|al hilal|al diriyah": true,
     "2026-12-04|neom sc|al kholood": true,
-    "2026-12-04|al khaleej|al ittihad": true
+    "2026-12-04|al khaleej|al ittihad": true,
+    "2026-12-04|al ahli|al faisaly": true,
+    "2026-12-04|al nassr|al qadsiah": true,
+    "2026-12-04|telstar|fc groningen": true,
+    "2026-12-04|mc alger|zamalek": true,
+    "2026-12-04|bologna|as roma": true,
+    "2026-12-04|alaves|espanyol": true,
+    "2026-12-04|sporting cp|maritimo": true
   },
   "lastVerify": {
-    "at": "2026-12-04T16:09:05.626Z",
+    "at": "2026-12-05T04:39:32.656Z",
     "verified": [
-      "2026-12-04|neom sc|al kholood",
-      "2026-12-04|al khaleej|al ittihad"
+      "2026-12-04|al ahli|al faisaly",
+      "2026-12-04|al nassr|al qadsiah",
+      "2026-12-04|telstar|fc groningen",
+      "2026-12-04|mc alger|zamalek",
+      "2026-12-04|bologna|as roma",
+      "2026-12-04|alaves|espanyol",
+      "2026-12-04|sporting cp|maritimo"
     ],
     "failed": {}
   }

@@ -524,7 +524,7 @@
     "2026-12-04|alaves|espanyol",
     "2026-12-04|sporting cp|maritimo"
   ],
-  "lastRun": "2026-12-05T04:39:24.289Z",
+  "lastRun": "2026-12-05T13:44:01.511Z",
   "pending": [
     {
       "date": "2026-12-04",
@@ -556,54 +556,6 @@
         ],
         "away": [
           "paris saint germain"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "home": "Al Fayha",
-      "away": "Al Fateh",
-      "league": "ksa.1",
-      "leagueName": "Saudi Pro League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-05",
-      "home": "Chelsea",
-      "away": "Liverpool",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-05",
-      "home": "Racing Santander",
-      "away": "Deportivo",
-      "league": "esp.1",
-      "leagueName": "Spanish LALIGA",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "racing santander"
-        ],
-        "away": [
-          "deportivo"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "home": "Orlando Pirates",
-      "away": "RSB Berkane",
-      "league": "caf.champions",
-      "leagueName": "CAF Champions League",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "orlando pirates"
-        ],
-        "away": [
-          "rsb berkane"
         ]
       }
     },

@@ -325,7 +325,12 @@
     "2026-12-06|marseille|nice": "https://www.flashscore.com/match/football/marseille-SblU3Hee/nice-YagoQJpq/?mid=OYUajfGa",
     "2026-12-06|fc dallas|st louis city sc": "https://www.flashscore.com/match/football/fc-dallas-4GtbI4Q1/st-louis-city-4r4sKQud/?mid=61UtPfN5",
     "2026-12-06|vancouver whitecaps|san jose earthquakes": "https://www.flashscore.com/match/football/san-jose-earthquakes-x05z14ue/vancouver-whitecaps-K2dlua5N/?mid=ERXlNYiI",
-    "2026-12-05|new england revolution|columbus crew": "https://www.flashscore.com/match/football/columbus-crew-pQ8rarA7/new-england-revolution-tr3oe8I8/?mid=YmWYQGhg"
+    "2026-12-05|new england revolution|columbus crew": "https://www.flashscore.com/match/football/columbus-crew-pQ8rarA7/new-england-revolution-tr3oe8I8/?mid=YmWYQGhg",
+    "2026-12-07|abha|al kholood": "https://www.flashscore.com/match/football/abha-lnEqnhJf/al-kholood-Mqs1WbFK/?mid=QDaBV7XP",
+    "2026-12-07|venezia|sassuolo": "https://www.flashscore.com/match/football/sassuolo-QDdvI0zl/venezia-MkPmVv50/?mid=YkqkMrvg",
+    "2026-12-07|fiorentina|cagliari": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/fiorentina-Q3A3IbXH/?mid=vXJqgpA6",
+    "2026-12-07|sevilla|malaga": "https://www.flashscore.com/match/football/malaga-25tIqYiJ/sevilla-h8oAv4Ts/?mid=pIzQUm43",
+    "2026-12-07|alverca|moreirense": "https://www.flashscore.com/match/football/alverca-roaMksQg/moreirense-8d9NGt9H/?mid=bysT1EgB"
   },
   "harvested": [
     "2026-10-26|paris saint germain|lyon",
@@ -553,301 +558,25 @@
     "2026-12-05|lens|le havre ac",
     "2026-12-05|paris fc|le mans",
     "2026-12-05|strasbourg|lorient",
-    "2026-12-05|braga|arouca"
+    "2026-12-05|braga|arouca",
+    "2026-12-06|heerenveen|sc cambuur",
+    "2026-12-06|genoa|torino",
+    "2026-12-06|osasuna|elche",
+    "2026-12-06|everton|fulham",
+    "2026-12-06|lazio|atalanta",
+    "2026-12-06|troyes|lyon",
+    "2026-12-06|estrela|gil vicente",
+    "2026-12-06|rio ave|casa pia",
+    "2026-12-06|horoya|pyramids fc",
+    "2026-12-06|juventus|udinese",
+    "2026-12-06|charlotte fc|fc cincinnati",
+    "2026-12-06|getafe|valencia",
+    "2026-12-06|ac milan|parma",
+    "2026-12-06|marseille|nice",
+    "2026-12-06|fc dallas|st louis city sc"
   ],
-  "lastRun": "2026-12-06T19:22:45.983Z",
+  "lastRun": "2026-12-07T01:32:02.047Z",
   "pending": [
-    {
-      "date": "2026-12-05",
-      "home": "Racing Santander",
-      "away": "Deportivo",
-      "league": "esp.1",
-      "leagueName": "Spanish LALIGA",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "racing santander"
-        ],
-        "away": [
-          "deportivo"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "home": "Orlando Pirates",
-      "away": "RSB Berkane",
-      "league": "caf.champions",
-      "leagueName": "CAF Champions League",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "orlando pirates"
-        ],
-        "away": [
-          "rsb berkane"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "home": "1. FC Union Berlin",
-      "away": "Hamburg SV",
-      "league": "ger.1",
-      "leagueName": "German Bundesliga",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "1 fc union berlin"
-        ],
-        "away": [
-          "hamburg sv"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "home": "Bayer Leverkusen",
-      "away": "Borussia Mönchengladbach",
-      "league": "ger.1",
-      "leagueName": "German Bundesliga",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "bayer leverkusen"
-        ],
-        "away": [
-          "borussia monchengladbach"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "home": "FC Augsburg",
-      "away": "FC Cologne",
-      "league": "ger.1",
-      "leagueName": "German Bundesliga",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "fc augsburg",
-          "augsburg"
-        ],
-        "away": [
-          "fc cologne",
-          "cologne"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "home": "SC Freiburg",
-      "away": "TSG Hoffenheim",
-      "league": "ger.1",
-      "leagueName": "German Bundesliga",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "sc freiburg",
-          "freiburg"
-        ],
-        "away": [
-          "tsg hoffenheim"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "home": "AFC Bournemouth",
-      "away": "Hull City",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "afc bournemouth"
-        ],
-        "away": [
-          "hull city"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "home": "Leeds United",
-      "away": "Ipswich Town",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "leeds united"
-        ],
-        "away": [
-          "ipswich town"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "home": "C.D. Nacional",
-      "away": "Benfica",
-      "league": "por.1",
-      "leagueName": "Portuguese Primeira Liga",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "c d nacional"
-        ],
-        "away": [
-          "benfica"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "home": "Willem II",
-      "away": "Feyenoord Rotterdam",
-      "league": "ned.1",
-      "leagueName": "Dutch Eredivisie",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "willem ii"
-        ],
-        "away": [
-          "feyenoord rotterdam"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "home": "Lille",
-      "away": "AJ Auxerre",
-      "league": "fra.1",
-      "leagueName": "French Ligue 1",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "lille"
-        ],
-        "away": [
-          "aj auxerre"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "home": "Manchester United",
-      "away": "Coventry City",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "manchester united"
-        ],
-        "away": [
-          "coventry city"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "home": "Frosinone",
-      "away": "Internazionale",
-      "league": "ita.1",
-      "leagueName": "Italian Serie A",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "frosinone"
-        ],
-        "away": [
-          "internazionale"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "home": "Nottingham Forest",
-      "away": "Brighton & Hove Albion",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "nottingham forest"
-        ],
-        "away": [
-          "brighton hove albion"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "home": "Sparta Rotterdam",
-      "away": "NEC Nijmegen",
-      "league": "ned.1",
-      "leagueName": "Dutch Eredivisie",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "sparta rotterdam"
-        ],
-        "away": [
-          "nec nijmegen"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "home": "AZ Alkmaar",
-      "away": "PSV Eindhoven",
-      "league": "ned.1",
-      "leagueName": "Dutch Eredivisie",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "az alkmaar"
-        ],
-        "away": [
-          "psv eindhoven"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "home": "Maghreb As De Fès",
-      "away": "Al Hilal Omdurman",
-      "league": "caf.champions",
-      "leagueName": "CAF Champions League",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "maghreb as de fes"
-        ],
-        "away": [
-          "al hilal omdurman"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "home": "Fortuna Sittard",
-      "away": "PEC Zwolle",
-      "league": "ned.1",
-      "leagueName": "Dutch Eredivisie",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "fortuna sittard"
-        ],
-        "away": [
-          "pec zwolle"
-        ]
-      }
-    },
     {
       "date": "2026-12-06",
       "home": "Ajax Amsterdam",
@@ -1014,11 +743,27 @@
     },
     {
       "date": "2026-12-06",
+      "home": "Estoril",
+      "away": "Vitória de Guimaraes",
+      "league": "por.1",
+      "leagueName": "Portuguese Primeira Liga",
+      "reason": "no flashscore url (mapping + discovery missed)",
+      "tried": {
+        "home": [
+          "estoril"
+        ],
+        "away": [
+          "vitoria de guimaraes"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-06",
       "home": "FC Nouadhibou",
       "away": "Esperance Sportive de Tunis",
       "league": "caf.champions",
       "leagueName": "CAF Champions League",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "fc nouadhibou",
@@ -1031,27 +776,11 @@
     },
     {
       "date": "2026-12-06",
-      "home": "AC Milan",
-      "away": "Parma",
-      "league": "ita.1",
-      "leagueName": "Italian Serie A",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-06",
-      "home": "Marseille",
-      "away": "Nice",
-      "league": "fra.1",
-      "leagueName": "French Ligue 1",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-06",
       "home": "Atlético Madrid",
       "away": "Real Betis",
       "league": "esp.1",
       "leagueName": "Spanish LALIGA",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "atletico madrid"
@@ -1067,7 +796,7 @@
       "away": "Académico de Viseu",
       "league": "por.1",
       "leagueName": "Portuguese Primeira Liga",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "fc famalicao",
@@ -1079,19 +808,43 @@
       }
     },
     {
-      "date": "2026-12-06",
-      "home": "FC Dallas",
-      "away": "St. Louis CITY SC",
-      "league": "usa.1",
-      "leagueName": "MLS",
+      "date": "2026-12-07",
+      "home": "Abha",
+      "away": "Al Kholood",
+      "league": "ksa.1",
+      "leagueName": "Saudi Pro League",
       "reason": "odds page yielded no 1X2 table"
     },
     {
-      "date": "2026-12-06",
-      "home": "Vancouver Whitecaps",
-      "away": "San Jose Earthquakes",
-      "league": "usa.1",
-      "leagueName": "MLS",
+      "date": "2026-12-07",
+      "home": "Venezia",
+      "away": "Sassuolo",
+      "league": "ita.1",
+      "leagueName": "Italian Serie A",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-07",
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "league": "ita.1",
+      "leagueName": "Italian Serie A",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-07",
+      "home": "Sevilla",
+      "away": "Málaga",
+      "league": "esp.1",
+      "leagueName": "Spanish LALIGA",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-07",
+      "home": "Alverca",
+      "away": "Moreirense",
+      "league": "por.1",
+      "leagueName": "Portuguese Primeira Liga",
       "reason": "odds page yielded no 1X2 table"
     }
   ],
@@ -1113,23 +866,11 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-06T19:22:46.267Z",
-    "sent": 11,
-    "stored": 0,
-    "keptHarvested": false,
-    "prunedKeys": [
-      "2026-12-05|new england revolution|columbus crew",
-      "2026-12-06|heerenveen|sc cambuur",
-      "2026-12-06|genoa|torino",
-      "2026-12-06|osasuna|elche",
-      "2026-12-06|everton|fulham",
-      "2026-12-06|lazio|atalanta",
-      "2026-12-06|troyes|lyon",
-      "2026-12-06|estrela|gil vicente",
-      "2026-12-06|rio ave|casa pia",
-      "2026-12-06|horoya|pyramids fc",
-      "2026-12-06|juventus|udinese"
-    ]
+    "at": "2026-12-07T01:32:05.476Z",
+    "sent": 15,
+    "stored": 15,
+    "keptHarvested": true,
+    "prunedKeys": []
   },
   "verifiedStored": {
     "2026-10-29|al khaleej|al hazem": true,
@@ -1354,13 +1095,42 @@
     "2026-12-05|lens|le havre ac": true,
     "2026-12-05|paris fc|le mans": true,
     "2026-12-05|strasbourg|lorient": true,
-    "2026-12-05|braga|arouca": true
+    "2026-12-05|braga|arouca": true,
+    "2026-12-06|heerenveen|sc cambuur": true,
+    "2026-12-06|genoa|torino": true,
+    "2026-12-06|osasuna|elche": true,
+    "2026-12-06|everton|fulham": true,
+    "2026-12-06|lazio|atalanta": true,
+    "2026-12-06|troyes|lyon": true,
+    "2026-12-06|estrela|gil vicente": true,
+    "2026-12-06|rio ave|casa pia": true,
+    "2026-12-06|horoya|pyramids fc": true,
+    "2026-12-06|juventus|udinese": true,
+    "2026-12-06|charlotte fc|fc cincinnati": true,
+    "2026-12-06|getafe|valencia": true,
+    "2026-12-06|ac milan|parma": true,
+    "2026-12-06|marseille|nice": true,
+    "2026-12-06|fc dallas|st louis city sc": true
   },
   "lastVerify": {
-    "at": "2026-12-06T11:02:59.884Z",
-    "verified": [],
-    "failed": {
-      "2026-12-05|new england revolution|columbus crew": "not stored"
-    }
+    "at": "2026-12-07T01:32:16.249Z",
+    "verified": [
+      "2026-12-06|heerenveen|sc cambuur",
+      "2026-12-06|genoa|torino",
+      "2026-12-06|osasuna|elche",
+      "2026-12-06|everton|fulham",
+      "2026-12-06|lazio|atalanta",
+      "2026-12-06|troyes|lyon",
+      "2026-12-06|estrela|gil vicente",
+      "2026-12-06|rio ave|casa pia",
+      "2026-12-06|horoya|pyramids fc",
+      "2026-12-06|juventus|udinese",
+      "2026-12-06|charlotte fc|fc cincinnati",
+      "2026-12-06|getafe|valencia",
+      "2026-12-06|ac milan|parma",
+      "2026-12-06|marseille|nice",
+      "2026-12-06|fc dallas|st louis city sc"
+    ],
+    "failed": {}
   }
 }

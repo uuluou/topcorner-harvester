@@ -573,9 +573,10 @@
     "2026-12-06|getafe|valencia",
     "2026-12-06|ac milan|parma",
     "2026-12-06|marseille|nice",
-    "2026-12-06|fc dallas|st louis city sc"
+    "2026-12-06|fc dallas|st louis city sc",
+    "2026-12-06|vancouver whitecaps|san jose earthquakes"
   ],
-  "lastRun": "2026-12-07T01:32:02.047Z",
+  "lastRun": "2026-12-07T10:00:34.450Z",
   "pending": [
     {
       "date": "2026-12-06",
@@ -866,9 +867,9 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-07T01:32:05.476Z",
-    "sent": 15,
-    "stored": 15,
+    "at": "2026-12-07T10:00:34.930Z",
+    "sent": 1,
+    "stored": 1,
     "keptHarvested": true,
     "prunedKeys": []
   },
@@ -1110,26 +1111,13 @@
     "2026-12-06|getafe|valencia": true,
     "2026-12-06|ac milan|parma": true,
     "2026-12-06|marseille|nice": true,
-    "2026-12-06|fc dallas|st louis city sc": true
+    "2026-12-06|fc dallas|st louis city sc": true,
+    "2026-12-06|vancouver whitecaps|san jose earthquakes": true
   },
   "lastVerify": {
-    "at": "2026-12-07T01:32:16.249Z",
+    "at": "2026-12-07T10:00:35.752Z",
     "verified": [
-      "2026-12-06|heerenveen|sc cambuur",
-      "2026-12-06|genoa|torino",
-      "2026-12-06|osasuna|elche",
-      "2026-12-06|everton|fulham",
-      "2026-12-06|lazio|atalanta",
-      "2026-12-06|troyes|lyon",
-      "2026-12-06|estrela|gil vicente",
-      "2026-12-06|rio ave|casa pia",
-      "2026-12-06|horoya|pyramids fc",
-      "2026-12-06|juventus|udinese",
-      "2026-12-06|charlotte fc|fc cincinnati",
-      "2026-12-06|getafe|valencia",
-      "2026-12-06|ac milan|parma",
-      "2026-12-06|marseille|nice",
-      "2026-12-06|fc dallas|st louis city sc"
+      "2026-12-06|vancouver whitecaps|san jose earthquakes"
     ],
     "failed": {}
   }

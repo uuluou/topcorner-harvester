@@ -586,7 +586,7 @@
     "2026-12-07|sevilla|malaga",
     "2026-12-07|alverca|moreirense"
   ],
-  "lastRun": "2026-12-08T08:44:28.668Z",
+  "lastRun": "2026-12-08T20:53:54.934Z",
   "pending": [
     {
       "date": "2026-12-08",
@@ -594,7 +594,7 @@
       "away": "Feyenoord Rotterdam",
       "league": "uefa.champions",
       "leagueName": "UEFA Champions League",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "viking fk"
@@ -610,7 +610,7 @@
       "away": "Sabah FK",
       "league": "uefa.champions",
       "leagueName": "UEFA Champions League",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "villarreal"
@@ -619,78 +619,6 @@
           "sabah fk"
         ]
       }
-    },
-    {
-      "date": "2026-12-08",
-      "home": "AEK Athens",
-      "away": "Galatasaray",
-      "league": "uefa.champions",
-      "leagueName": "UEFA Champions League",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "aek athens"
-        ],
-        "away": [
-          "galatasaray"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-08",
-      "home": "AS Roma",
-      "away": "Sporting CP",
-      "league": "uefa.champions",
-      "leagueName": "UEFA Champions League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-08",
-      "home": "Aston Villa",
-      "away": "Paris Saint-Germain",
-      "league": "uefa.champions",
-      "leagueName": "UEFA Champions League",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "aston villa"
-        ],
-        "away": [
-          "paris saint germain"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-08",
-      "home": "Barcelona",
-      "away": "Manchester City",
-      "league": "uefa.champions",
-      "leagueName": "UEFA Champions League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-08",
-      "home": "Bayern Munich",
-      "away": "Slavia Prague",
-      "league": "uefa.champions",
-      "leagueName": "UEFA Champions League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-08",
-      "home": "Manchester United",
-      "away": "RB Leipzig",
-      "league": "uefa.champions",
-      "leagueName": "UEFA Champions League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-08",
-      "home": "Napoli",
-      "away": "Club Brugge",
-      "league": "uefa.champions",
-      "leagueName": "UEFA Champions League",
-      "reason": "odds page yielded no 1X2 table"
     }
   ],
   "version": 1,

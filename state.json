@@ -579,9 +579,14 @@
     "2026-12-06|ac milan|parma",
     "2026-12-06|marseille|nice",
     "2026-12-06|fc dallas|st louis city sc",
-    "2026-12-06|vancouver whitecaps|san jose earthquakes"
+    "2026-12-06|vancouver whitecaps|san jose earthquakes",
+    "2026-12-07|abha|al kholood",
+    "2026-12-07|venezia|sassuolo",
+    "2026-12-07|fiorentina|cagliari",
+    "2026-12-07|sevilla|malaga",
+    "2026-12-07|alverca|moreirense"
   ],
-  "lastRun": "2026-12-07T23:49:36.594Z",
+  "lastRun": "2026-12-08T08:44:28.668Z",
   "pending": [
     {
       "date": "2026-12-08",
@@ -706,17 +711,11 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-07T23:49:36.988Z",
+    "at": "2026-12-08T08:44:30.160Z",
     "sent": 5,
-    "stored": 0,
-    "keptHarvested": false,
-    "prunedKeys": [
-      "2026-12-07|abha|al kholood",
-      "2026-12-07|venezia|sassuolo",
-      "2026-12-07|fiorentina|cagliari",
-      "2026-12-07|sevilla|malaga",
-      "2026-12-07|alverca|moreirense"
-    ]
+    "stored": 5,
+    "keptHarvested": true,
+    "prunedKeys": []
   },
   "verifiedStored": {
     "2026-10-29|al khaleej|al hazem": true,
@@ -957,12 +956,21 @@
     "2026-12-06|ac milan|parma": true,
     "2026-12-06|marseille|nice": true,
     "2026-12-06|fc dallas|st louis city sc": true,
-    "2026-12-06|vancouver whitecaps|san jose earthquakes": true
+    "2026-12-06|vancouver whitecaps|san jose earthquakes": true,
+    "2026-12-07|abha|al kholood": true,
+    "2026-12-07|venezia|sassuolo": true,
+    "2026-12-07|fiorentina|cagliari": true,
+    "2026-12-07|sevilla|malaga": true,
+    "2026-12-07|alverca|moreirense": true
   },
   "lastVerify": {
-    "at": "2026-12-07T10:00:35.752Z",
+    "at": "2026-12-08T08:44:34.046Z",
     "verified": [
-      "2026-12-06|vancouver whitecaps|san jose earthquakes"
+      "2026-12-07|abha|al kholood",
+      "2026-12-07|venezia|sassuolo",
+      "2026-12-07|fiorentina|cagliari",
+      "2026-12-07|sevilla|malaga",
+      "2026-12-07|alverca|moreirense"
     ],
     "failed": {}
   }

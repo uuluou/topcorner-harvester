@@ -591,7 +591,7 @@
     "2026-12-07|sevilla|malaga",
     "2026-12-07|alverca|moreirense"
   ],
-  "lastRun": "2026-12-09T05:23:59.652Z",
+  "lastRun": "2026-12-09T19:18:03.925Z",
   "pending": [
     {
       "date": "2026-12-08",
@@ -654,54 +654,6 @@
         ],
         "away": [
           "paris saint germain"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "home": "Real Betis",
-      "away": "Como",
-      "league": "uefa.champions",
-      "leagueName": "UEFA Champions League",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "real betis"
-        ],
-        "away": [
-          "como"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "home": "Slovan Bratislava",
-      "away": "Shakhtar Donetsk",
-      "league": "uefa.champions",
-      "leagueName": "UEFA Champions League",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "slovan bratislava"
-        ],
-        "away": [
-          "shakhtar donetsk"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "home": "Rayo Vallecano",
-      "away": "Athletic Club",
-      "league": "esp.1",
-      "leagueName": "Spanish LALIGA",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "rayo vallecano"
-        ],
-        "away": [
-          "athletic club"
         ]
       }
     },

@@ -621,7 +621,7 @@
     "2026-12-10|levski sofia|lillestrom",
     "2026-12-10|real sociedad|torreense"
   ],
-  "lastRun": "2026-12-11T02:01:58.532Z",
+  "lastRun": "2026-12-11T17:50:47.500Z",
   "pending": [
     {
       "date": "2026-12-10",
@@ -801,30 +801,6 @@
     },
     {
       "date": "2026-12-11",
-      "home": "Al Qadsiah",
-      "away": "Al Fateh",
-      "league": "ksa.1",
-      "leagueName": "Saudi Pro League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-11",
-      "home": "Al Kholood",
-      "away": "Al Hilal",
-      "league": "ksa.1",
-      "leagueName": "Saudi Pro League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-11",
-      "home": "Al Ittihad",
-      "away": "Al Ahli",
-      "league": "ksa.1",
-      "leagueName": "Saudi Pro League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-11",
       "home": "Hamburg SV",
       "away": "Schalke 04",
       "league": "ger.1",
@@ -906,11 +882,14 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-11T02:02:01.090Z",
-    "sent": 10,
-    "stored": 10,
-    "keptHarvested": true,
-    "prunedKeys": []
+    "at": "2026-12-11T17:50:47.898Z",
+    "sent": 2,
+    "stored": 0,
+    "keptHarvested": false,
+    "prunedKeys": [
+      "2026-12-11|al qadsiah|al fateh",
+      "2026-12-11|al kholood|al hilal"
+    ]
   },
   "verifiedStored": {
     "2026-10-29|al khaleej|al hazem": true,

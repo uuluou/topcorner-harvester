@@ -691,9 +691,13 @@
     "2026-12-13|napoli|ac milan",
     "2026-12-13|lyon|marseille",
     "2026-12-13|real madrid|osasuna",
-    "2026-12-13|fc porto|estrela"
+    "2026-12-13|fc porto|estrela",
+    "2026-12-14|atalanta|genoa",
+    "2026-12-14|juventus|monza",
+    "2026-12-14|espanyol|celta vigo",
+    "2026-12-14|benfica|braga"
   ],
-  "lastRun": "2026-12-14T05:25:56.975Z",
+  "lastRun": "2026-12-14T23:00:17.202Z",
   "pending": [
     {
       "date": "2026-12-13",
@@ -921,46 +925,6 @@
           "cambuur"
         ]
       }
-    },
-    {
-      "date": "2026-12-14",
-      "home": "Atalanta",
-      "away": "Genoa",
-      "league": "ita.1",
-      "leagueName": "Italian Serie A",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-14",
-      "home": "Juventus",
-      "away": "Monza",
-      "league": "ita.1",
-      "leagueName": "Italian Serie A",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-14",
-      "home": "Hull City",
-      "away": "Tottenham Hotspur",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-14",
-      "home": "Espanyol",
-      "away": "Celta Vigo",
-      "league": "esp.1",
-      "leagueName": "Spanish LALIGA",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-14",
-      "home": "Benfica",
-      "away": "Braga",
-      "league": "por.1",
-      "leagueName": "Portuguese Primeira Liga",
-      "reason": "odds page yielded no 1X2 table"
     }
   ],
   "version": 1,
@@ -981,9 +945,9 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-14T05:25:59.914Z",
-    "sent": 11,
-    "stored": 11,
+    "at": "2026-12-14T23:00:18.530Z",
+    "sent": 4,
+    "stored": 4,
     "keptHarvested": true,
     "prunedKeys": []
   },
@@ -1280,22 +1244,19 @@
     "2026-12-13|napoli|ac milan": true,
     "2026-12-13|lyon|marseille": true,
     "2026-12-13|real madrid|osasuna": true,
-    "2026-12-13|fc porto|estrela": true
+    "2026-12-13|fc porto|estrela": true,
+    "2026-12-14|atalanta|genoa": true,
+    "2026-12-14|juventus|monza": true,
+    "2026-12-14|espanyol|celta vigo": true,
+    "2026-12-14|benfica|braga": true
   },
   "lastVerify": {
-    "at": "2026-12-14T05:26:09.841Z",
+    "at": "2026-12-14T23:00:21.802Z",
     "verified": [
-      "2026-12-13|lorient|lille",
-      "2026-12-13|mainz|sc freiburg",
-      "2026-12-13|moreirense|fc famalicao",
-      "2026-12-13|parma|fiorentina",
-      "2026-12-13|real sociedad|getafe",
-      "2026-12-13|werder bremen|bayer leverkusen",
-      "2026-12-13|crystal palace|manchester united",
-      "2026-12-13|napoli|ac milan",
-      "2026-12-13|lyon|marseille",
-      "2026-12-13|real madrid|osasuna",
-      "2026-12-13|fc porto|estrela"
+      "2026-12-14|atalanta|genoa",
+      "2026-12-14|juventus|monza",
+      "2026-12-14|espanyol|celta vigo",
+      "2026-12-14|benfica|braga"
     ],
     "failed": {}
   }

@@ -700,9 +700,12 @@
     "2026-12-14|juventus|monza",
     "2026-12-14|espanyol|celta vigo",
     "2026-12-14|benfica|braga",
-    "2026-12-15|al ahli|al ettifaq"
+    "2026-12-15|al ahli|al ettifaq",
+    "2026-12-16|al fateh|al kholood",
+    "2026-12-16|al shabab|neom sc",
+    "2026-12-16|al fayha|al nassr"
   ],
-  "lastRun": "2026-12-16T07:48:06.098Z",
+  "lastRun": "2026-12-16T18:29:58.674Z",
   "pending": [
     {
       "date": "2026-12-15",
@@ -719,30 +722,6 @@
           "al qadsiah"
         ]
       }
-    },
-    {
-      "date": "2026-12-16",
-      "home": "Al Fateh",
-      "away": "Al Kholood",
-      "league": "ksa.1",
-      "leagueName": "Saudi Pro League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-16",
-      "home": "Al Shabab",
-      "away": "Neom SC",
-      "league": "ksa.1",
-      "leagueName": "Saudi Pro League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-16",
-      "home": "Al Fayha",
-      "away": "Al Nassr",
-      "league": "ksa.1",
-      "leagueName": "Saudi Pro League",
-      "reason": "odds page yielded no 1X2 table"
     }
   ],
   "version": 1,
@@ -763,9 +742,9 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-16T07:48:06.615Z",
-    "sent": 1,
-    "stored": 1,
+    "at": "2026-12-16T18:29:59.545Z",
+    "sent": 3,
+    "stored": 3,
     "keptHarvested": true,
     "prunedKeys": []
   },
@@ -1067,12 +1046,17 @@
     "2026-12-14|juventus|monza": true,
     "2026-12-14|espanyol|celta vigo": true,
     "2026-12-14|benfica|braga": true,
-    "2026-12-15|al ahli|al ettifaq": true
+    "2026-12-15|al ahli|al ettifaq": true,
+    "2026-12-16|al fateh|al kholood": true,
+    "2026-12-16|al shabab|neom sc": true,
+    "2026-12-16|al fayha|al nassr": true
   },
   "lastVerify": {
-    "at": "2026-12-16T07:48:07.731Z",
+    "at": "2026-12-16T18:30:02.726Z",
     "verified": [
-      "2026-12-15|al ahli|al ettifaq"
+      "2026-12-16|al fateh|al kholood",
+      "2026-12-16|al shabab|neom sc",
+      "2026-12-16|al fayha|al nassr"
     ],
     "failed": {}
   }

@@ -394,7 +394,10 @@
     "2026-12-14|hull city|tottenham hotspur": "https://www.flashscore.com/match/football/hull-city-S66R0t75/tottenham-UDg08Ohm/",
     "2026-12-14|espanyol|celta vigo": "https://www.flashscore.com/match/football/celta-vigo-8pvUZFhf/espanyol-QFfPdh1J/?mid=4O8BPDqL",
     "2026-12-14|benfica|braga": "https://www.flashscore.com/match/football/benfica-zBkyuyRI/braga-dpUer7ht/?mid=GEEb58H0",
-    "2026-12-15|al ahli|al ettifaq": "https://www.flashscore.com/match/football/al-ahli-sc-0MHmoCY0/al-ettifaq-fc-ncrXAWGn/?mid=OGqwlk0L"
+    "2026-12-15|al ahli|al ettifaq": "https://www.flashscore.com/match/football/al-ahli-sc-0MHmoCY0/al-ettifaq-fc-ncrXAWGn/?mid=OGqwlk0L",
+    "2026-12-16|al fateh|al kholood": "https://www.flashscore.com/match/football/al-fateh-OIDqIbjd/al-kholood-Mqs1WbFK/?mid=EknbyCGF",
+    "2026-12-16|al shabab|neom sc": "https://www.flashscore.com/match/football/al-shabab-Gzqmz0ya/neom-sc-SOrkawEs/?mid=SCYGt7he",
+    "2026-12-16|al fayha|al nassr": "https://www.flashscore.com/match/football/al-fayha-Meknfpi2/al-nassr-h4I89ZuE/?mid=06p6ZkoS"
   },
   "harvested": [
     "2026-10-26|paris saint germain|lyon",
@@ -696,14 +699,47 @@
     "2026-12-14|atalanta|genoa",
     "2026-12-14|juventus|monza",
     "2026-12-14|espanyol|celta vigo",
-    "2026-12-14|benfica|braga"
+    "2026-12-14|benfica|braga",
+    "2026-12-15|al ahli|al ettifaq"
   ],
-  "lastRun": "2026-12-15T16:31:11.647Z",
+  "lastRun": "2026-12-16T07:48:06.098Z",
   "pending": [
     {
       "date": "2026-12-15",
-      "home": "Al Ahli",
-      "away": "Al Ettifaq",
+      "home": "Al Hazem",
+      "away": "Al Qadsiah",
+      "league": "ksa.1",
+      "leagueName": "Saudi Pro League",
+      "reason": "no flashscore url (mapping + discovery missed)",
+      "tried": {
+        "home": [
+          "al hazem"
+        ],
+        "away": [
+          "al qadsiah"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "home": "Al Fateh",
+      "away": "Al Kholood",
+      "league": "ksa.1",
+      "leagueName": "Saudi Pro League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-16",
+      "home": "Al Shabab",
+      "away": "Neom SC",
+      "league": "ksa.1",
+      "leagueName": "Saudi Pro League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-16",
+      "home": "Al Fayha",
+      "away": "Al Nassr",
       "league": "ksa.1",
       "leagueName": "Saudi Pro League",
       "reason": "odds page yielded no 1X2 table"
@@ -727,9 +763,9 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-14T23:00:18.530Z",
-    "sent": 4,
-    "stored": 4,
+    "at": "2026-12-16T07:48:06.615Z",
+    "sent": 1,
+    "stored": 1,
     "keptHarvested": true,
     "prunedKeys": []
   },
@@ -1030,15 +1066,13 @@
     "2026-12-14|atalanta|genoa": true,
     "2026-12-14|juventus|monza": true,
     "2026-12-14|espanyol|celta vigo": true,
-    "2026-12-14|benfica|braga": true
+    "2026-12-14|benfica|braga": true,
+    "2026-12-15|al ahli|al ettifaq": true
   },
   "lastVerify": {
-    "at": "2026-12-14T23:00:21.802Z",
+    "at": "2026-12-16T07:48:07.731Z",
     "verified": [
-      "2026-12-14|atalanta|genoa",
-      "2026-12-14|juventus|monza",
-      "2026-12-14|espanyol|celta vigo",
-      "2026-12-14|benfica|braga"
+      "2026-12-15|al ahli|al ettifaq"
     ],
     "failed": {}
   }

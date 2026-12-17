@@ -705,27 +705,12 @@
     "2026-12-15|al ahli|al ettifaq",
     "2026-12-16|al fateh|al kholood",
     "2026-12-16|al shabab|neom sc",
-    "2026-12-16|al fayha|al nassr"
+    "2026-12-16|al fayha|al nassr",
+    "2026-12-17|al riyadh|al ittihad",
+    "2026-12-17|al hilal|abha"
   ],
-  "lastRun": "2026-12-17T13:46:07.834Z",
-  "pending": [
-    {
-      "date": "2026-12-17",
-      "home": "Al Riyadh",
-      "away": "Al Ittihad",
-      "league": "ksa.1",
-      "leagueName": "Saudi Pro League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-17",
-      "home": "Al Hilal",
-      "away": "Abha",
-      "league": "ksa.1",
-      "leagueName": "Saudi Pro League",
-      "reason": "odds page yielded no 1X2 table"
-    }
-  ],
+  "lastRun": "2026-12-17T18:44:09.048Z",
+  "pending": [],
   "version": 1,
   "reharvestAttempts": {
     "2026-10-27|abha|al faisaly": 0,
@@ -744,9 +729,9 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-16T18:29:59.545Z",
-    "sent": 3,
-    "stored": 3,
+    "at": "2026-12-17T18:44:09.739Z",
+    "sent": 2,
+    "stored": 2,
     "keptHarvested": true,
     "prunedKeys": []
   },
@@ -1051,14 +1036,15 @@
     "2026-12-15|al ahli|al ettifaq": true,
     "2026-12-16|al fateh|al kholood": true,
     "2026-12-16|al shabab|neom sc": true,
-    "2026-12-16|al fayha|al nassr": true
+    "2026-12-16|al fayha|al nassr": true,
+    "2026-12-17|al riyadh|al ittihad": true,
+    "2026-12-17|al hilal|abha": true
   },
   "lastVerify": {
-    "at": "2026-12-16T18:30:02.726Z",
+    "at": "2026-12-17T18:44:12.008Z",
     "verified": [
-      "2026-12-16|al fateh|al kholood",
-      "2026-12-16|al shabab|neom sc",
-      "2026-12-16|al fayha|al nassr"
+      "2026-12-17|al riyadh|al ittihad",
+      "2026-12-17|al hilal|abha"
     ],
     "failed": {}
   }

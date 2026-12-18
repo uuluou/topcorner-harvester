@@ -714,7 +714,7 @@
     "2026-12-17|al riyadh|al ittihad",
     "2026-12-17|al hilal|abha"
   ],
-  "lastRun": "2026-12-18T14:15:53.540Z",
+  "lastRun": "2026-12-18T19:03:48.514Z",
   "pending": [
     {
       "date": "2026-12-18",
@@ -722,7 +722,7 @@
       "away": "Al Faisaly",
       "league": "ksa.1",
       "leagueName": "Saudi Pro League",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "al taawoun"
@@ -731,22 +731,6 @@
           "al faisaly"
         ]
       }
-    },
-    {
-      "date": "2026-12-18",
-      "home": "Pyramids FC",
-      "away": "Al Hilal Omdurman",
-      "league": "caf.champions",
-      "leagueName": "CAF Champions League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-18",
-      "home": "Frosinone",
-      "away": "Lazio",
-      "league": "ita.1",
-      "leagueName": "Italian Serie A",
-      "reason": "odds page yielded no 1X2 table"
     },
     {
       "date": "2026-12-18",
@@ -831,11 +815,14 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-17T18:44:09.739Z",
+    "at": "2026-12-18T19:03:48.904Z",
     "sent": 2,
-    "stored": 2,
-    "keptHarvested": true,
-    "prunedKeys": []
+    "stored": 0,
+    "keptHarvested": false,
+    "prunedKeys": [
+      "2026-12-18|al khaleej|al diriyah",
+      "2026-12-18|pyramids fc|al hilal omdurman"
+    ]
   },
   "verifiedStored": {
     "2026-10-29|al khaleej|al hazem": true,

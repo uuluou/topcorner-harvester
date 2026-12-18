@@ -714,16 +714,8 @@
     "2026-12-17|al riyadh|al ittihad",
     "2026-12-17|al hilal|abha"
   ],
-  "lastRun": "2026-12-18T07:22:05.884Z",
+  "lastRun": "2026-12-18T14:15:53.540Z",
   "pending": [
-    {
-      "date": "2026-12-18",
-      "home": "Al Khaleej",
-      "away": "Al Diriyah",
-      "league": "ksa.1",
-      "leagueName": "Saudi Pro League",
-      "reason": "odds page yielded no 1X2 table"
-    },
     {
       "date": "2026-12-18",
       "home": "Al Taawoun",

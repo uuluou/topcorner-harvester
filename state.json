@@ -714,7 +714,7 @@
     "2026-12-17|al riyadh|al ittihad",
     "2026-12-17|al hilal|abha"
   ],
-  "lastRun": "2026-12-18T19:03:48.514Z",
+  "lastRun": "2026-12-18T22:48:50.654Z",
   "pending": [
     {
       "date": "2026-12-18",
@@ -734,19 +734,11 @@
     },
     {
       "date": "2026-12-18",
-      "home": "Telstar",
-      "away": "Willem II",
-      "league": "ned.1",
-      "leagueName": "Dutch Eredivisie",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-18",
       "home": "Esperance Sportive de Tunis",
       "away": "Petro de Luanda",
       "league": "caf.champions",
       "leagueName": "CAF Champions League",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "esperance sportive de tunis"
@@ -758,19 +750,11 @@
     },
     {
       "date": "2026-12-18",
-      "home": "Bayern Munich",
-      "away": "Werder Bremen",
-      "league": "ger.1",
-      "leagueName": "German Bundesliga",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-18",
       "home": "Lecce",
       "away": "Internazionale",
       "league": "ita.1",
       "leagueName": "Italian Serie A",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "lecce"
@@ -815,13 +799,16 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-18T19:03:48.904Z",
-    "sent": 2,
+    "at": "2026-12-18T22:48:50.905Z",
+    "sent": 5,
     "stored": 0,
     "keptHarvested": false,
     "prunedKeys": [
       "2026-12-18|al khaleej|al diriyah",
-      "2026-12-18|pyramids fc|al hilal omdurman"
+      "2026-12-18|pyramids fc|al hilal omdurman",
+      "2026-12-18|frosinone|lazio",
+      "2026-12-18|telstar|willem ii",
+      "2026-12-18|bayern munich|werder bremen"
     ]
   },
   "verifiedStored": {

@@ -399,7 +399,12 @@
     "2026-12-16|al shabab|neom sc": "https://www.flashscore.com/match/football/al-shabab-Gzqmz0ya/neom-sc-SOrkawEs/?mid=SCYGt7he",
     "2026-12-16|al fayha|al nassr": "https://www.flashscore.com/match/football/al-fayha-Meknfpi2/al-nassr-h4I89ZuE/?mid=06p6ZkoS",
     "2026-12-17|al riyadh|al ittihad": "https://www.flashscore.com/match/football/al-ittihad-QmsyAjWh/al-riyadh-l6Iu2w06/?mid=KnV8rTNr",
-    "2026-12-17|al hilal|abha": "https://www.flashscore.com/match/football/abha-lnEqnhJf/al-hilal-hxxcePl9/?mid=42ZqS7w2"
+    "2026-12-17|al hilal|abha": "https://www.flashscore.com/match/football/abha-lnEqnhJf/al-hilal-hxxcePl9/?mid=42ZqS7w2",
+    "2026-12-18|al khaleej|al diriyah": "https://www.flashscore.com/match/football/al-diriyah-URqHJiim/al-khaleej-UanWW9fq/?mid=WlyxUT8k",
+    "2026-12-18|pyramids fc|al hilal omdurman": "https://www.flashscore.com/match/football/al-hilal-omdurman-Ior3fTEA/pyramids-zyHMiDZ6/?mid=QqGtHIIa",
+    "2026-12-18|frosinone|lazio": "https://www.flashscore.com/match/football/frosinone-pfo9H1Wp/lazio-URcSl02h/?mid=pErcP8j2",
+    "2026-12-18|telstar|willem ii": "https://www.flashscore.com/match/football/telstar-Aw0qTPat/willem-ii-6u3qag0G/?mid=E1AlQL8s",
+    "2026-12-18|bayern munich|werder bremen": "https://www.flashscore.com/match/football/bayern-munich-nVp0wiqd/werder-bremen-Ig1f1fy3/?mid=S4nVFjld"
   },
   "harvested": [
     "2026-10-26|paris saint germain|lyon",
@@ -709,8 +714,113 @@
     "2026-12-17|al riyadh|al ittihad",
     "2026-12-17|al hilal|abha"
   ],
-  "lastRun": "2026-12-17T22:35:04.098Z",
-  "pending": [],
+  "lastRun": "2026-12-18T01:46:54.304Z",
+  "pending": [
+    {
+      "date": "2026-12-18",
+      "home": "Al Khaleej",
+      "away": "Al Diriyah",
+      "league": "ksa.1",
+      "leagueName": "Saudi Pro League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-18",
+      "home": "Al Taawoun",
+      "away": "Al Faisaly",
+      "league": "ksa.1",
+      "leagueName": "Saudi Pro League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "al taawoun"
+        ],
+        "away": [
+          "al faisaly"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "home": "Pyramids FC",
+      "away": "Al Hilal Omdurman",
+      "league": "caf.champions",
+      "leagueName": "CAF Champions League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-18",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "league": "ita.1",
+      "leagueName": "Italian Serie A",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-18",
+      "home": "Telstar",
+      "away": "Willem II",
+      "league": "ned.1",
+      "leagueName": "Dutch Eredivisie",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-18",
+      "home": "Esperance Sportive de Tunis",
+      "away": "Petro de Luanda",
+      "league": "caf.champions",
+      "leagueName": "CAF Champions League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "esperance sportive de tunis"
+        ],
+        "away": [
+          "petro de luanda"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "league": "ger.1",
+      "leagueName": "German Bundesliga",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-18",
+      "home": "Lecce",
+      "away": "Internazionale",
+      "league": "ita.1",
+      "leagueName": "Italian Serie A",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "lecce"
+        ],
+        "away": [
+          "internazionale"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "home": "Vancouver Whitecaps",
+      "away": "New England Revolution",
+      "league": "usa.1",
+      "leagueName": "MLS",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "vancouver whitecaps"
+        ],
+        "away": [
+          "new england revolution"
+        ]
+      }
+    }
+  ],
   "version": 1,
   "reharvestAttempts": {
     "2026-10-27|abha|al faisaly": 0,

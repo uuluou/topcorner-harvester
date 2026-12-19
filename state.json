@@ -736,7 +736,7 @@
     "2026-12-18|telstar|willem ii",
     "2026-12-18|bayern munich|werder bremen"
   ],
-  "lastRun": "2026-12-19T13:13:38.137Z",
+  "lastRun": "2026-12-19T17:49:17.339Z",
   "pending": [
     {
       "date": "2026-12-18",
@@ -788,19 +788,19 @@
     },
     {
       "date": "2026-12-19",
-      "home": "Sassuolo",
-      "away": "Parma",
-      "league": "ita.1",
-      "leagueName": "Italian Serie A",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-19",
-      "home": "Bayer Leverkusen",
-      "away": "Eintracht Frankfurt",
-      "league": "ger.1",
-      "leagueName": "German Bundesliga",
-      "reason": "odds page yielded no 1X2 table"
+      "home": "Brentford",
+      "away": "Newcastle United",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "no flashscore url (mapping + discovery missed)",
+      "tried": {
+        "home": [
+          "brentford"
+        ],
+        "away": [
+          "newcastle united"
+        ]
+      }
     },
     {
       "date": "2026-12-19",
@@ -808,7 +808,7 @@
       "away": "SC Paderborn 07",
       "league": "ger.1",
       "leagueName": "German Bundesliga",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "fc augsburg",
@@ -826,7 +826,7 @@
       "away": "FC Cologne",
       "league": "ger.1",
       "leagueName": "German Bundesliga",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "mainz"
@@ -843,7 +843,7 @@
       "away": "Hamburg SV",
       "league": "ger.1",
       "leagueName": "German Bundesliga",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "sv elversberg"
@@ -859,7 +859,7 @@
       "away": "Coventry City",
       "league": "eng.1",
       "leagueName": "English Premier League",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "afc bournemouth"
@@ -875,7 +875,7 @@
       "away": "Fulham",
       "league": "eng.1",
       "leagueName": "English Premier League",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "leeds united"
@@ -884,54 +884,6 @@
           "fulham"
         ]
       }
-    },
-    {
-      "date": "2026-12-19",
-      "home": "Manchester City",
-      "away": "Hull City",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-19",
-      "home": "Valencia",
-      "away": "Espanyol",
-      "league": "esp.1",
-      "leagueName": "Spanish LALIGA",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-19",
-      "home": "Excelsior",
-      "away": "AZ Alkmaar",
-      "league": "ned.1",
-      "leagueName": "Dutch Eredivisie",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-19",
-      "home": "Club Africain",
-      "away": "MC Alger",
-      "league": "caf.champions",
-      "leagueName": "CAF Champions League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-19",
-      "home": "Zamalek",
-      "away": "Young Africans",
-      "league": "caf.champions",
-      "leagueName": "CAF Champions League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-19",
-      "home": "AC Milan",
-      "away": "Como",
-      "league": "ita.1",
-      "leagueName": "Italian Serie A",
-      "reason": "odds page yielded no 1X2 table"
     },
     {
       "date": "2026-12-19",
@@ -1073,11 +1025,19 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-19T13:13:38.588Z",
-    "sent": 1,
-    "stored": 1,
-    "keptHarvested": true,
-    "prunedKeys": []
+    "at": "2026-12-19T17:49:17.781Z",
+    "sent": 7,
+    "stored": 0,
+    "keptHarvested": false,
+    "prunedKeys": [
+      "2026-12-18|vancouver whitecaps|new england revolution",
+      "2026-12-19|sevilla|racing santander",
+      "2026-12-19|sassuolo|parma",
+      "2026-12-19|bayer leverkusen|eintracht frankfurt",
+      "2026-12-19|manchester city|hull city",
+      "2026-12-19|valencia|espanyol",
+      "2026-12-19|excelsior|az alkmaar"
+    ]
   },
   "verifiedStored": {
     "2026-10-29|al khaleej|al hazem": true,

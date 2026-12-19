@@ -736,7 +736,7 @@
     "2026-12-18|telstar|willem ii",
     "2026-12-18|bayern munich|werder bremen"
   ],
-  "lastRun": "2026-12-19T07:05:46.310Z",
+  "lastRun": "2026-12-19T13:13:38.137Z",
   "pending": [
     {
       "date": "2026-12-18",
@@ -785,30 +785,6 @@
           "internazionale"
         ]
       }
-    },
-    {
-      "date": "2026-12-19",
-      "home": "Brentford",
-      "away": "Newcastle United",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "brentford"
-        ],
-        "away": [
-          "newcastle united"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-19",
-      "home": "Sevilla",
-      "away": "Racing Santander",
-      "league": "esp.1",
-      "leagueName": "Spanish LALIGA",
-      "reason": "odds page yielded no 1X2 table"
     },
     {
       "date": "2026-12-19",
@@ -1097,7 +1073,7 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-19T07:05:46.719Z",
+    "at": "2026-12-19T13:13:38.588Z",
     "sent": 1,
     "stored": 1,
     "keptHarvested": true,
@@ -1414,7 +1390,7 @@
     "2026-12-18|bayern munich|werder bremen": true
   },
   "lastVerify": {
-    "at": "2026-12-19T07:05:47.874Z",
+    "at": "2026-12-19T13:13:39.676Z",
     "verified": [],
     "failed": {
       "2026-12-18|vancouver whitecaps|new england revolution": "not stored"

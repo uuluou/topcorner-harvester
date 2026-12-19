@@ -420,7 +420,8 @@
     "2026-12-19|as roma|juventus": "https://www.flashscore.com/match/football/as-roma-zVqqL0ma/juventus-C06aJvIB/?mid=8OsUw85e",
     "2026-12-19|barcelona|real sociedad": "https://www.flashscore.com/match/football/barcelona-SKbpVP5K/real-sociedad-jNvak2f3/?mid=lh8eYsSh",
     "2026-12-19|fc utrecht|heerenveen": "https://www.flashscore.com/match/football/heerenveen-EDjXSyWG/utrecht-p6QXMgOj/?mid=S8lie197",
-    "2026-12-19|arouca|casa pia": "https://www.flashscore.com/match/football/arouca-fJqfm7CG/casa-pia-QFHt9Zgs/?mid=KUgWJ7Wg"
+    "2026-12-19|arouca|casa pia": "https://www.flashscore.com/match/football/arouca-fJqfm7CG/casa-pia-QFHt9Zgs/?mid=KUgWJ7Wg",
+    "2026-12-18|vancouver whitecaps|new england revolution": "https://www.flashscore.com/match/football/new-england-revolution-tr3oe8I8/vancouver-whitecaps-K2dlua5N/?mid=SlW3k2gJ"
   },
   "harvested": [
     "2026-10-26|paris saint germain|lyon",
@@ -735,7 +736,7 @@
     "2026-12-18|telstar|willem ii",
     "2026-12-18|bayern munich|werder bremen"
   ],
-  "lastRun": "2026-12-19T01:51:45.264Z",
+  "lastRun": "2026-12-19T07:05:46.310Z",
   "pending": [
     {
       "date": "2026-12-18",
@@ -1096,9 +1097,9 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-19T01:51:47.321Z",
-    "sent": 5,
-    "stored": 5,
+    "at": "2026-12-19T07:05:46.719Z",
+    "sent": 1,
+    "stored": 1,
     "keptHarvested": true,
     "prunedKeys": []
   },
@@ -1413,14 +1414,10 @@
     "2026-12-18|bayern munich|werder bremen": true
   },
   "lastVerify": {
-    "at": "2026-12-19T01:51:50.282Z",
-    "verified": [
-      "2026-12-18|al khaleej|al diriyah",
-      "2026-12-18|pyramids fc|al hilal omdurman",
-      "2026-12-18|frosinone|lazio",
-      "2026-12-18|telstar|willem ii",
-      "2026-12-18|bayern munich|werder bremen"
-    ],
-    "failed": {}
+    "at": "2026-12-19T07:05:47.874Z",
+    "verified": [],
+    "failed": {
+      "2026-12-18|vancouver whitecaps|new england revolution": "not stored"
+    }
   }
 }

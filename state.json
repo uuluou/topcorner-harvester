@@ -404,7 +404,23 @@
     "2026-12-18|pyramids fc|al hilal omdurman": "https://www.flashscore.com/match/football/al-hilal-omdurman-Ior3fTEA/pyramids-zyHMiDZ6/?mid=QqGtHIIa",
     "2026-12-18|frosinone|lazio": "https://www.flashscore.com/match/football/frosinone-pfo9H1Wp/lazio-URcSl02h/?mid=pErcP8j2",
     "2026-12-18|telstar|willem ii": "https://www.flashscore.com/match/football/telstar-Aw0qTPat/willem-ii-6u3qag0G/?mid=E1AlQL8s",
-    "2026-12-18|bayern munich|werder bremen": "https://www.flashscore.com/match/football/bayern-munich-nVp0wiqd/werder-bremen-Ig1f1fy3/?mid=S4nVFjld"
+    "2026-12-18|bayern munich|werder bremen": "https://www.flashscore.com/match/football/bayern-munich-nVp0wiqd/werder-bremen-Ig1f1fy3/?mid=S4nVFjld",
+    "2026-12-19|sevilla|racing santander": "https://www.flashscore.com/match/football/racing-santander-nVpEwOrl/sevilla-h8oAv4Ts/?mid=6BmTnssn",
+    "2026-12-19|sassuolo|parma": "https://www.flashscore.com/match/football/parma-6DxlaxHN/sassuolo-QDdvI0zl/?mid=Gloxxnz8",
+    "2026-12-19|bayer leverkusen|eintracht frankfurt": "https://www.flashscore.com/match/football/bayer-leverkusen-4jcj2zMd/eintracht-frankfurt-8vndvXTk/?mid=SOxPyYAF",
+    "2026-12-19|manchester city|hull city": "https://www.flashscore.com/match/football/hull-city-S66R0t75/manchester-city-Wtn9Stg0/?mid=dY1e9H04",
+    "2026-12-19|valencia|espanyol": "https://www.flashscore.com/match/football/espanyol-QFfPdh1J/valencia-CQeaytrD/?mid=C8jyoLBb",
+    "2026-12-19|excelsior|az alkmaar": "https://www.flashscore.com/match/football/az-alkmaar-2RxOow1i/excelsior-nNlLsRUr/?mid=fejqcNve",
+    "2026-12-19|club africain|mc alger": "https://www.flashscore.com/match/football/club-africain-C2lt6Igm/mc-alger-tnY2Lfcp/?mid=Q5Xl6tmp",
+    "2026-12-19|zamalek|young africans": "https://www.flashscore.com/match/football/young-africans-dMbOiRbT/zamalek-Qk0VR4IS/?mid=2V26uvqR",
+    "2026-12-19|ac milan|como": "https://www.flashscore.com/match/football/ac-milan-8Sa8HInO/como-ttyLthOA/?mid=0bvMuUzq",
+    "2026-12-19|liverpool|tottenham hotspur": "https://www.flashscore.com/match/football/liverpool-lId4TMwf/tottenham-UDg08Ohm/",
+    "2026-12-19|osasuna|villarreal": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/villarreal-lUatW5jE/?mid=rZ9BUaRH",
+    "2026-12-19|alverca|gil vicente": "https://www.flashscore.com/match/football/alverca-roaMksQg/gil-vicente-CS0fFFd8/?mid=GY4hRkvK",
+    "2026-12-19|as roma|juventus": "https://www.flashscore.com/match/football/as-roma-zVqqL0ma/juventus-C06aJvIB/?mid=8OsUw85e",
+    "2026-12-19|barcelona|real sociedad": "https://www.flashscore.com/match/football/barcelona-SKbpVP5K/real-sociedad-jNvak2f3/?mid=lh8eYsSh",
+    "2026-12-19|fc utrecht|heerenveen": "https://www.flashscore.com/match/football/heerenveen-EDjXSyWG/utrecht-p6QXMgOj/?mid=S8lie197",
+    "2026-12-19|arouca|casa pia": "https://www.flashscore.com/match/football/arouca-fJqfm7CG/casa-pia-QFHt9Zgs/?mid=KUgWJ7Wg"
   },
   "harvested": [
     "2026-10-26|paris saint germain|lyon",
@@ -712,9 +728,14 @@
     "2026-12-16|al shabab|neom sc",
     "2026-12-16|al fayha|al nassr",
     "2026-12-17|al riyadh|al ittihad",
-    "2026-12-17|al hilal|abha"
+    "2026-12-17|al hilal|abha",
+    "2026-12-18|al khaleej|al diriyah",
+    "2026-12-18|pyramids fc|al hilal omdurman",
+    "2026-12-18|frosinone|lazio",
+    "2026-12-18|telstar|willem ii",
+    "2026-12-18|bayern munich|werder bremen"
   ],
-  "lastRun": "2026-12-18T22:48:50.654Z",
+  "lastRun": "2026-12-19T01:51:45.264Z",
   "pending": [
     {
       "date": "2026-12-18",
@@ -765,20 +786,296 @@
       }
     },
     {
-      "date": "2026-12-18",
-      "home": "Vancouver Whitecaps",
-      "away": "New England Revolution",
-      "league": "usa.1",
-      "leagueName": "MLS",
+      "date": "2026-12-19",
+      "home": "Brentford",
+      "away": "Newcastle United",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
       "reason": "no flashscore url for odds",
       "tried": {
         "home": [
-          "vancouver whitecaps"
+          "brentford"
         ],
         "away": [
-          "new england revolution"
+          "newcastle united"
         ]
       }
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Sevilla",
+      "away": "Racing Santander",
+      "league": "esp.1",
+      "leagueName": "Spanish LALIGA",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Sassuolo",
+      "away": "Parma",
+      "league": "ita.1",
+      "leagueName": "Italian Serie A",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Bayer Leverkusen",
+      "away": "Eintracht Frankfurt",
+      "league": "ger.1",
+      "leagueName": "German Bundesliga",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-19",
+      "home": "FC Augsburg",
+      "away": "SC Paderborn 07",
+      "league": "ger.1",
+      "leagueName": "German Bundesliga",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "fc augsburg",
+          "augsburg"
+        ],
+        "away": [
+          "sc paderborn 07",
+          "paderborn 07"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Mainz",
+      "away": "FC Cologne",
+      "league": "ger.1",
+      "leagueName": "German Bundesliga",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "mainz"
+        ],
+        "away": [
+          "fc cologne",
+          "cologne"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "home": "SV Elversberg",
+      "away": "Hamburg SV",
+      "league": "ger.1",
+      "leagueName": "German Bundesliga",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "sv elversberg"
+        ],
+        "away": [
+          "hamburg sv"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "home": "AFC Bournemouth",
+      "away": "Coventry City",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "afc bournemouth"
+        ],
+        "away": [
+          "coventry city"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Leeds United",
+      "away": "Fulham",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "leeds united"
+        ],
+        "away": [
+          "fulham"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Manchester City",
+      "away": "Hull City",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Valencia",
+      "away": "Espanyol",
+      "league": "esp.1",
+      "leagueName": "Spanish LALIGA",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Excelsior",
+      "away": "AZ Alkmaar",
+      "league": "ned.1",
+      "leagueName": "Dutch Eredivisie",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Club Africain",
+      "away": "MC Alger",
+      "league": "caf.champions",
+      "leagueName": "CAF Champions League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Zamalek",
+      "away": "Young Africans",
+      "league": "caf.champions",
+      "leagueName": "CAF Champions League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-19",
+      "home": "AC Milan",
+      "away": "Como",
+      "league": "ita.1",
+      "leagueName": "Italian Serie A",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Osasuna",
+      "away": "Villarreal",
+      "league": "esp.1",
+      "leagueName": "Spanish LALIGA",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-19",
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "league": "ger.1",
+      "leagueName": "German Bundesliga",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "rb leipzig"
+        ],
+        "away": [
+          "borussia dortmund"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Fortuna Sittard",
+      "away": "Sparta Rotterdam",
+      "league": "ned.1",
+      "leagueName": "Dutch Eredivisie",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "fortuna sittard"
+        ],
+        "away": [
+          "sparta rotterdam"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Alverca",
+      "away": "Gil Vicente",
+      "league": "por.1",
+      "leagueName": "Portuguese Primeira Liga",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Maghreb As De Fès",
+      "away": "Horoya",
+      "league": "caf.champions",
+      "leagueName": "CAF Champions League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "maghreb as de fes"
+        ],
+        "away": [
+          "horoya"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "home": "RSB Berkane",
+      "away": "Simba SC",
+      "league": "caf.champions",
+      "leagueName": "CAF Champions League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "rsb berkane"
+        ],
+        "away": [
+          "simba sc",
+          "simba"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "home": "AS Roma",
+      "away": "Juventus",
+      "league": "ita.1",
+      "leagueName": "Italian Serie A",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Barcelona",
+      "away": "Real Sociedad",
+      "league": "esp.1",
+      "leagueName": "Spanish LALIGA",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-19",
+      "home": "FC Utrecht",
+      "away": "Heerenveen",
+      "league": "ned.1",
+      "leagueName": "Dutch Eredivisie",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Arouca",
+      "away": "Casa Pia",
+      "league": "por.1",
+      "leagueName": "Portuguese Primeira Liga",
+      "reason": "odds page yielded no 1X2 table"
     }
   ],
   "version": 1,
@@ -799,17 +1096,11 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-18T22:48:50.905Z",
+    "at": "2026-12-19T01:51:47.321Z",
     "sent": 5,
-    "stored": 0,
-    "keptHarvested": false,
-    "prunedKeys": [
-      "2026-12-18|al khaleej|al diriyah",
-      "2026-12-18|pyramids fc|al hilal omdurman",
-      "2026-12-18|frosinone|lazio",
-      "2026-12-18|telstar|willem ii",
-      "2026-12-18|bayern munich|werder bremen"
-    ]
+    "stored": 5,
+    "keptHarvested": true,
+    "prunedKeys": []
   },
   "verifiedStored": {
     "2026-10-29|al khaleej|al hazem": true,
@@ -1114,13 +1405,21 @@
     "2026-12-16|al shabab|neom sc": true,
     "2026-12-16|al fayha|al nassr": true,
     "2026-12-17|al riyadh|al ittihad": true,
-    "2026-12-17|al hilal|abha": true
+    "2026-12-17|al hilal|abha": true,
+    "2026-12-18|al khaleej|al diriyah": true,
+    "2026-12-18|pyramids fc|al hilal omdurman": true,
+    "2026-12-18|frosinone|lazio": true,
+    "2026-12-18|telstar|willem ii": true,
+    "2026-12-18|bayern munich|werder bremen": true
   },
   "lastVerify": {
-    "at": "2026-12-17T18:44:12.008Z",
+    "at": "2026-12-19T01:51:50.282Z",
     "verified": [
-      "2026-12-17|al riyadh|al ittihad",
-      "2026-12-17|al hilal|abha"
+      "2026-12-18|al khaleej|al diriyah",
+      "2026-12-18|pyramids fc|al hilal omdurman",
+      "2026-12-18|frosinone|lazio",
+      "2026-12-18|telstar|willem ii",
+      "2026-12-18|bayern munich|werder bremen"
     ],
     "failed": {}
   }

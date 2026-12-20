@@ -767,7 +767,7 @@
     "2026-12-19|fc utrecht|heerenveen",
     "2026-12-19|arouca|casa pia"
   ],
-  "lastRun": "2026-12-20T08:39:52.649Z",
+  "lastRun": "2026-12-20T14:52:16.857Z",
   "pending": [
     {
       "date": "2026-12-19",
@@ -939,7 +939,7 @@
       "away": "ADO Den Haag",
       "league": "ned.1",
       "leagueName": "Dutch Eredivisie",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "nec nijmegen"
@@ -948,103 +948,6 @@
           "ado den haag"
         ]
       }
-    },
-    {
-      "date": "2026-12-20",
-      "home": "Fiorentina",
-      "away": "Bologna",
-      "league": "ita.1",
-      "leagueName": "Italian Serie A",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-20",
-      "home": "Rayo Vallecano",
-      "away": "Málaga",
-      "league": "esp.1",
-      "leagueName": "Spanish LALIGA",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-20",
-      "home": "Feyenoord Rotterdam",
-      "away": "FC Twente",
-      "league": "ned.1",
-      "leagueName": "Dutch Eredivisie",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "feyenoord rotterdam"
-        ],
-        "away": [
-          "fc twente",
-          "twente"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "home": "SC Cambuur",
-      "away": "FC Groningen",
-      "league": "ned.1",
-      "leagueName": "Dutch Eredivisie",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-20",
-      "home": "Brighton & Hove Albion",
-      "away": "Ipswich Town",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "brighton hove albion"
-        ],
-        "away": [
-          "ipswich town"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "home": "Nottingham Forest",
-      "away": "Everton",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-20",
-      "home": "Sunderland",
-      "away": "Crystal Palace",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-20",
-      "home": "Torino",
-      "away": "Cagliari",
-      "league": "ita.1",
-      "leagueName": "Italian Serie A",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-20",
-      "home": "Venezia",
-      "away": "Monza",
-      "league": "ita.1",
-      "leagueName": "Italian Serie A",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-20",
-      "home": "SC Freiburg",
-      "away": "VfB Stuttgart",
-      "league": "ger.1",
-      "leagueName": "German Bundesliga",
-      "reason": "odds page yielded no 1X2 table"
     },
     {
       "date": "2026-12-20",

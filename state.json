@@ -767,7 +767,7 @@
     "2026-12-19|fc utrecht|heerenveen",
     "2026-12-19|arouca|casa pia"
   ],
-  "lastRun": "2026-12-20T19:01:46.089Z",
+  "lastRun": "2026-12-20T22:21:13.270Z",
   "pending": [
     {
       "date": "2026-12-19",
@@ -1048,11 +1048,27 @@
     },
     {
       "date": "2026-12-20",
+      "home": "Schalke 04",
+      "away": "Borussia Mönchengladbach",
+      "league": "ger.1",
+      "leagueName": "German Bundesliga",
+      "reason": "no flashscore url (mapping + discovery missed)",
+      "tried": {
+        "home": [
+          "schalke 04"
+        ],
+        "away": [
+          "borussia monchengladbach"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-20",
       "home": "PSV Eindhoven",
       "away": "PEC Zwolle",
       "league": "ned.1",
       "leagueName": "Dutch Eredivisie",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "psv eindhoven"
@@ -1064,41 +1080,17 @@
     },
     {
       "date": "2026-12-20",
-      "home": "Atalanta",
-      "away": "Napoli",
-      "league": "ita.1",
-      "leagueName": "Italian Serie A",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-20",
       "home": "Deportivo",
       "away": "Real Madrid",
       "league": "esp.1",
       "leagueName": "Spanish LALIGA",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "deportivo"
         ],
         "away": [
           "real madrid"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "home": "Santa Clara",
-      "away": "Vitória de Guimaraes",
-      "league": "por.1",
-      "leagueName": "Portuguese Primeira Liga",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "santa clara"
-        ],
-        "away": [
-          "vitoria de guimaraes"
         ]
       }
     }
@@ -1121,14 +1113,17 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-20T19:01:46.322Z",
-    "sent": 3,
+    "at": "2026-12-20T22:21:13.537Z",
+    "sent": 6,
     "stored": 0,
     "keptHarvested": false,
     "prunedKeys": [
       "2026-12-20|sc cambuur|fc groningen",
       "2026-12-20|torino|cagliari",
-      "2026-12-20|wiliete sc|fc nouadhibou"
+      "2026-12-20|wiliete sc|fc nouadhibou",
+      "2026-12-20|genoa|udinese",
+      "2026-12-20|getafe|levante",
+      "2026-12-20|estrela|maritimo"
     ]
   },
   "verifiedStored": {

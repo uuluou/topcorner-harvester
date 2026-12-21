@@ -776,9 +776,10 @@
     "2026-12-20|wiliete sc|fc nouadhibou",
     "2026-12-20|genoa|udinese",
     "2026-12-20|getafe|levante",
-    "2026-12-20|estrela|maritimo"
+    "2026-12-20|estrela|maritimo",
+    "2026-12-21|al riyadh|al hilal"
   ],
-  "lastRun": "2026-12-21T07:43:57.649Z",
+  "lastRun": "2026-12-21T17:18:37.027Z",
   "pending": [
     {
       "date": "2026-12-20",
@@ -959,22 +960,6 @@
     },
     {
       "date": "2026-12-21",
-      "home": "Al Riyadh",
-      "away": "Al Hilal",
-      "league": "ksa.1",
-      "leagueName": "Saudi Pro League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-21",
-      "home": "Al Ittihad",
-      "away": "Al Shabab",
-      "league": "ksa.1",
-      "leagueName": "Saudi Pro League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-21",
       "home": "Rio Ave",
       "away": "Benfica",
       "league": "por.1",
@@ -1032,9 +1017,9 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-21T01:27:52.108Z",
-    "sent": 6,
-    "stored": 6,
+    "at": "2026-12-21T17:18:37.676Z",
+    "sent": 1,
+    "stored": 1,
     "keptHarvested": true,
     "prunedKeys": []
   },
@@ -1367,17 +1352,13 @@
     "2026-12-20|wiliete sc|fc nouadhibou": true,
     "2026-12-20|genoa|udinese": true,
     "2026-12-20|getafe|levante": true,
-    "2026-12-20|estrela|maritimo": true
+    "2026-12-20|estrela|maritimo": true,
+    "2026-12-21|al riyadh|al hilal": true
   },
   "lastVerify": {
-    "at": "2026-12-21T01:27:56.411Z",
+    "at": "2026-12-21T17:18:38.773Z",
     "verified": [
-      "2026-12-20|sc cambuur|fc groningen",
-      "2026-12-20|torino|cagliari",
-      "2026-12-20|wiliete sc|fc nouadhibou",
-      "2026-12-20|genoa|udinese",
-      "2026-12-20|getafe|levante",
-      "2026-12-20|estrela|maritimo"
+      "2026-12-21|al riyadh|al hilal"
     ],
     "failed": {}
   }

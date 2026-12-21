@@ -442,7 +442,8 @@
     "2026-12-21|al ittihad|al shabab": "https://www.flashscore.com/match/football/al-ittihad-QmsyAjWh/al-shabab-Gzqmz0ya/?mid=6PC1D8Bs",
     "2026-12-21|rio ave|benfica": "https://www.flashscore.com/match/football/benfica-zBkyuyRI/rio-ave-jPzXLi4l/?mid=Obl3Y6om",
     "2026-12-21|chelsea|aston villa": "https://www.flashscore.com/match/football/aston-villa-W00wmLO0/chelsea-4fGZN2oK/?mid=nuQVhdGN",
-    "2026-12-21|fc famalicao|fc porto": "https://www.flashscore.com/match/football/famalicao-ABBgitC3/fc-porto-S2NmScGp/?mid=0MAoGPVI"
+    "2026-12-21|fc famalicao|fc porto": "https://www.flashscore.com/match/football/famalicao-ABBgitC3/fc-porto-S2NmScGp/?mid=0MAoGPVI",
+    "2026-12-22|sporting cp|estoril": "https://www.flashscore.com/match/football/estoril-htoKuYZl/sporting-cp-tljXuHBC/"
   },
   "harvested": [
     "2026-10-26|paris saint germain|lyon",
@@ -777,210 +778,21 @@
     "2026-12-20|genoa|udinese",
     "2026-12-20|getafe|levante",
     "2026-12-20|estrela|maritimo",
-    "2026-12-21|al riyadh|al hilal"
+    "2026-12-21|al riyadh|al hilal",
+    "2026-12-21|al ittihad|al shabab",
+    "2026-12-21|rio ave|benfica",
+    "2026-12-21|chelsea|aston villa",
+    "2026-12-21|fc famalicao|fc porto"
   ],
-  "lastRun": "2026-12-21T17:18:37.027Z",
+  "lastRun": "2026-12-21T23:44:30.223Z",
   "pending": [
-    {
-      "date": "2026-12-20",
-      "home": "NEC Nijmegen",
-      "away": "ADO Den Haag",
-      "league": "ned.1",
-      "leagueName": "Dutch Eredivisie",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "nec nijmegen"
-        ],
-        "away": [
-          "ado den haag"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "home": "Feyenoord Rotterdam",
-      "away": "FC Twente",
-      "league": "ned.1",
-      "leagueName": "Dutch Eredivisie",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "feyenoord rotterdam"
-        ],
-        "away": [
-          "fc twente",
-          "twente"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "home": "Brighton & Hove Albion",
-      "away": "Ipswich Town",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "brighton hove albion"
-        ],
-        "away": [
-          "ipswich town"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "home": "C.D. Nacional",
-      "away": "Moreirense",
-      "league": "por.1",
-      "leagueName": "Portuguese Primeira Liga",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "c d nacional"
-        ],
-        "away": [
-          "moreirense"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "home": "Go Ahead Eagles",
-      "away": "Ajax Amsterdam",
-      "league": "ned.1",
-      "leagueName": "Dutch Eredivisie",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "go ahead eagles"
-        ],
-        "away": [
-          "ajax amsterdam"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "home": "Colombe Sportiv Du Dja Et Lobo",
-      "away": "Orlando Pirates",
-      "league": "caf.champions",
-      "leagueName": "CAF Champions League",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "colombe sportiv du dja et lobo"
-        ],
-        "away": [
-          "orlando pirates"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "home": "1. FC Union Berlin",
-      "away": "TSG Hoffenheim",
-      "league": "ger.1",
-      "leagueName": "German Bundesliga",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "1 fc union berlin"
-        ],
-        "away": [
-          "tsg hoffenheim"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "home": "Schalke 04",
-      "away": "Borussia Mönchengladbach",
-      "league": "ger.1",
-      "leagueName": "German Bundesliga",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "schalke 04"
-        ],
-        "away": [
-          "borussia monchengladbach"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "home": "PSV Eindhoven",
-      "away": "PEC Zwolle",
-      "league": "ned.1",
-      "leagueName": "Dutch Eredivisie",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "psv eindhoven"
-        ],
-        "away": [
-          "pec zwolle"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "home": "Deportivo",
-      "away": "Real Madrid",
-      "league": "esp.1",
-      "leagueName": "Spanish LALIGA",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "deportivo"
-        ],
-        "away": [
-          "real madrid"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "home": "Santa Clara",
-      "away": "Vitória de Guimaraes",
-      "league": "por.1",
-      "leagueName": "Portuguese Primeira Liga",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "santa clara"
-        ],
-        "away": [
-          "vitoria de guimaraes"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-21",
-      "home": "Rio Ave",
-      "away": "Benfica",
-      "league": "por.1",
-      "leagueName": "Portuguese Primeira Liga",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-21",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "odds page yielded no 1X2 table"
-    },
     {
       "date": "2026-12-21",
       "home": "Athletic Club",
       "away": "Real Betis",
       "league": "esp.1",
       "leagueName": "Spanish LALIGA",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "athletic club"
@@ -991,9 +803,25 @@
       }
     },
     {
-      "date": "2026-12-21",
-      "home": "FC Famalicao",
-      "away": "FC Porto",
+      "date": "2026-12-22",
+      "home": "Braga",
+      "away": "Académico de Viseu",
+      "league": "por.1",
+      "leagueName": "Portuguese Primeira Liga",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "braga"
+        ],
+        "away": [
+          "academico de viseu"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "home": "Sporting CP",
+      "away": "Estoril",
       "league": "por.1",
       "leagueName": "Portuguese Primeira Liga",
       "reason": "odds page yielded no 1X2 table"
@@ -1017,9 +845,9 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-21T17:18:37.676Z",
-    "sent": 1,
-    "stored": 1,
+    "at": "2026-12-21T23:44:31.876Z",
+    "sent": 4,
+    "stored": 4,
     "keptHarvested": true,
     "prunedKeys": []
   },
@@ -1353,12 +1181,19 @@
     "2026-12-20|genoa|udinese": true,
     "2026-12-20|getafe|levante": true,
     "2026-12-20|estrela|maritimo": true,
-    "2026-12-21|al riyadh|al hilal": true
+    "2026-12-21|al riyadh|al hilal": true,
+    "2026-12-21|al ittihad|al shabab": true,
+    "2026-12-21|rio ave|benfica": true,
+    "2026-12-21|chelsea|aston villa": true,
+    "2026-12-21|fc famalicao|fc porto": true
   },
   "lastVerify": {
-    "at": "2026-12-21T17:18:38.773Z",
+    "at": "2026-12-21T23:44:34.991Z",
     "verified": [
-      "2026-12-21|al riyadh|al hilal"
+      "2026-12-21|al ittihad|al shabab",
+      "2026-12-21|rio ave|benfica",
+      "2026-12-21|chelsea|aston villa",
+      "2026-12-21|fc famalicao|fc porto"
     ],
     "failed": {}
   }

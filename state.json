@@ -784,31 +784,23 @@
     "2026-12-21|chelsea|aston villa",
     "2026-12-21|fc famalicao|fc porto"
   ],
-  "lastRun": "2026-12-22T19:07:57.436Z",
+  "lastRun": "2026-12-22T23:49:30.069Z",
   "pending": [
     {
-      "date": "2026-12-21",
-      "home": "Athletic Club",
-      "away": "Real Betis",
-      "league": "esp.1",
-      "leagueName": "Spanish LALIGA",
+      "date": "2026-12-22",
+      "home": "Braga",
+      "away": "Académico de Viseu",
+      "league": "por.1",
+      "leagueName": "Portuguese Primeira Liga",
       "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
-          "athletic club"
+          "braga"
         ],
         "away": [
-          "real betis"
+          "academico de viseu"
         ]
       }
-    },
-    {
-      "date": "2026-12-22",
-      "home": "Sporting CP",
-      "away": "Estoril",
-      "league": "por.1",
-      "leagueName": "Portuguese Primeira Liga",
-      "reason": "odds page yielded no 1X2 table"
     }
   ],
   "version": 1,

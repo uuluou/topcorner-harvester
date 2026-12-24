@@ -784,25 +784,8 @@
     "2026-12-21|chelsea|aston villa",
     "2026-12-21|fc famalicao|fc porto"
   ],
-  "lastRun": "2026-12-23T22:40:24.501Z",
-  "pending": [
-    {
-      "date": "2026-12-22",
-      "home": "Braga",
-      "away": "Académico de Viseu",
-      "league": "por.1",
-      "leagueName": "Portuguese Primeira Liga",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "braga"
-        ],
-        "away": [
-          "academico de viseu"
-        ]
-      }
-    }
-  ],
+  "lastRun": "2026-12-24T02:56:01.178Z",
+  "pending": [],
   "version": 1,
   "reharvestAttempts": {
     "2026-10-27|abha|al faisaly": 0,

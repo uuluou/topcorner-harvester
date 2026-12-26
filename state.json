@@ -443,7 +443,9 @@
     "2026-12-21|rio ave|benfica": "https://www.flashscore.com/match/football/benfica-zBkyuyRI/rio-ave-jPzXLi4l/?mid=Obl3Y6om",
     "2026-12-21|chelsea|aston villa": "https://www.flashscore.com/match/football/aston-villa-W00wmLO0/chelsea-4fGZN2oK/?mid=nuQVhdGN",
     "2026-12-21|fc famalicao|fc porto": "https://www.flashscore.com/match/football/famalicao-ABBgitC3/fc-porto-S2NmScGp/?mid=0MAoGPVI",
-    "2026-12-22|sporting cp|estoril": "https://www.flashscore.com/match/football/estoril-htoKuYZl/sporting-cp-tljXuHBC/"
+    "2026-12-22|sporting cp|estoril": "https://www.flashscore.com/match/football/estoril-htoKuYZl/sporting-cp-tljXuHBC/",
+    "2026-12-26|everton|sunderland": "https://www.flashscore.com/match/football/everton-KluSTr9s/sunderland-WSzc94ws/?mid=CpC83nUr",
+    "2026-12-26|hull city|liverpool": "https://www.flashscore.com/match/football/hull-city-S66R0t75/liverpool-lId4TMwf/?mid=hxTNa4T7"
   },
   "harvested": [
     "2026-10-26|paris saint germain|lyon",
@@ -784,8 +786,105 @@
     "2026-12-21|chelsea|aston villa",
     "2026-12-21|fc famalicao|fc porto"
   ],
-  "lastRun": "2026-12-25T21:40:31.893Z",
-  "pending": [],
+  "lastRun": "2026-12-26T01:49:17.224Z",
+  "pending": [
+    {
+      "date": "2026-12-26",
+      "home": "Aston Villa",
+      "away": "Leeds United",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "aston villa"
+        ],
+        "away": [
+          "leeds united"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "home": "Everton",
+      "away": "Sunderland",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-26",
+      "home": "Fulham",
+      "away": "Brighton & Hove Albion",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "fulham"
+        ],
+        "away": [
+          "brighton hove albion"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "ipswich town"
+        ],
+        "away": [
+          "brentford"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "home": "Tottenham Hotspur",
+      "away": "AFC Bournemouth",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "tottenham hotspur"
+        ],
+        "away": [
+          "afc bournemouth"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-26",
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "newcastle united"
+        ],
+        "away": [
+          "manchester city"
+        ]
+      }
+    }
+  ],
   "version": 1,
   "reharvestAttempts": {
     "2026-10-27|abha|al faisaly": 0,

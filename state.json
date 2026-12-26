@@ -785,9 +785,10 @@
     "2026-12-21|rio ave|benfica",
     "2026-12-21|chelsea|aston villa",
     "2026-12-21|fc famalicao|fc porto",
-    "2026-12-26|everton|sunderland"
+    "2026-12-26|everton|sunderland",
+    "2026-12-26|hull city|liverpool"
   ],
-  "lastRun": "2026-12-26T19:09:56.419Z",
+  "lastRun": "2026-12-26T22:48:45.234Z",
   "pending": [
     {
       "date": "2026-12-26",
@@ -859,7 +860,7 @@
       "away": "Manchester City",
       "league": "eng.1",
       "leagueName": "English Premier League",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "newcastle united"
@@ -888,7 +889,7 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-26T19:09:56.862Z",
+    "at": "2026-12-26T22:48:45.675Z",
     "sent": 1,
     "stored": 1,
     "keptHarvested": true,
@@ -1229,12 +1230,13 @@
     "2026-12-21|rio ave|benfica": true,
     "2026-12-21|chelsea|aston villa": true,
     "2026-12-21|fc famalicao|fc porto": true,
-    "2026-12-26|everton|sunderland": true
+    "2026-12-26|everton|sunderland": true,
+    "2026-12-26|hull city|liverpool": true
   },
   "lastVerify": {
-    "at": "2026-12-26T19:09:58.179Z",
+    "at": "2026-12-26T22:48:46.971Z",
     "verified": [
-      "2026-12-26|everton|sunderland"
+      "2026-12-26|hull city|liverpool"
     ],
     "failed": {}
   }

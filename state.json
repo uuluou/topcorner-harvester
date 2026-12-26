@@ -784,9 +784,10 @@
     "2026-12-21|al ittihad|al shabab",
     "2026-12-21|rio ave|benfica",
     "2026-12-21|chelsea|aston villa",
-    "2026-12-21|fc famalicao|fc porto"
+    "2026-12-21|fc famalicao|fc porto",
+    "2026-12-26|everton|sunderland"
   ],
-  "lastRun": "2026-12-26T14:46:09.450Z",
+  "lastRun": "2026-12-26T19:09:56.419Z",
   "pending": [
     {
       "date": "2026-12-26",
@@ -806,19 +807,11 @@
     },
     {
       "date": "2026-12-26",
-      "home": "Everton",
-      "away": "Sunderland",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-26",
       "home": "Fulham",
       "away": "Brighton & Hove Albion",
       "league": "eng.1",
       "leagueName": "English Premier League",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "fulham"
@@ -834,7 +827,7 @@
       "away": "Brentford",
       "league": "eng.1",
       "leagueName": "English Premier League",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "ipswich town"
@@ -850,7 +843,7 @@
       "away": "AFC Bournemouth",
       "league": "eng.1",
       "leagueName": "English Premier League",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "tottenham hotspur"
@@ -859,14 +852,6 @@
           "afc bournemouth"
         ]
       }
-    },
-    {
-      "date": "2026-12-26",
-      "home": "Hull City",
-      "away": "Liverpool",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "odds page yielded no 1X2 table"
     },
     {
       "date": "2026-12-26",
@@ -903,9 +888,9 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-21T23:44:31.876Z",
-    "sent": 4,
-    "stored": 4,
+    "at": "2026-12-26T19:09:56.862Z",
+    "sent": 1,
+    "stored": 1,
     "keptHarvested": true,
     "prunedKeys": []
   },
@@ -1243,15 +1228,13 @@
     "2026-12-21|al ittihad|al shabab": true,
     "2026-12-21|rio ave|benfica": true,
     "2026-12-21|chelsea|aston villa": true,
-    "2026-12-21|fc famalicao|fc porto": true
+    "2026-12-21|fc famalicao|fc porto": true,
+    "2026-12-26|everton|sunderland": true
   },
   "lastVerify": {
-    "at": "2026-12-21T23:44:34.991Z",
+    "at": "2026-12-26T19:09:58.179Z",
     "verified": [
-      "2026-12-21|al ittihad|al shabab",
-      "2026-12-21|rio ave|benfica",
-      "2026-12-21|chelsea|aston villa",
-      "2026-12-21|fc famalicao|fc porto"
+      "2026-12-26|everton|sunderland"
     ],
     "failed": {}
   }

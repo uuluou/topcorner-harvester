@@ -445,7 +445,10 @@
     "2026-12-21|fc famalicao|fc porto": "https://www.flashscore.com/match/football/famalicao-ABBgitC3/fc-porto-S2NmScGp/?mid=0MAoGPVI",
     "2026-12-22|sporting cp|estoril": "https://www.flashscore.com/match/football/estoril-htoKuYZl/sporting-cp-tljXuHBC/",
     "2026-12-26|everton|sunderland": "https://www.flashscore.com/match/football/everton-KluSTr9s/sunderland-WSzc94ws/?mid=CpC83nUr",
-    "2026-12-26|hull city|liverpool": "https://www.flashscore.com/match/football/hull-city-S66R0t75/liverpool-lId4TMwf/?mid=hxTNa4T7"
+    "2026-12-26|hull city|liverpool": "https://www.flashscore.com/match/football/hull-city-S66R0t75/liverpool-lId4TMwf/?mid=hxTNa4T7",
+    "2026-12-27|santa clara|estrela": "https://www.flashscore.com/match/football/estrela-da-amadora-hrYABE5k/santa-clara-YmQyLBJf/?mid=QomInc6c",
+    "2026-12-27|manchester united|nottingham forest": "https://www.flashscore.com/match/football/manchester-united-ppjDR086/nottingham-UsushcZr/",
+    "2026-12-27|crystal palace|arsenal": "https://www.flashscore.com/match/football/arsenal-hA1Zm19f/crystal-palace-AovF1Mia/?mid=GEQx986L"
   },
   "harvested": [
     "2026-10-26|paris saint germain|lyon",
@@ -788,7 +791,7 @@
     "2026-12-26|everton|sunderland",
     "2026-12-26|hull city|liverpool"
   ],
-  "lastRun": "2026-12-26T22:48:45.234Z",
+  "lastRun": "2026-12-27T02:01:31.112Z",
   "pending": [
     {
       "date": "2026-12-26",
@@ -869,6 +872,46 @@
           "manchester city"
         ]
       }
+    },
+    {
+      "date": "2026-12-27",
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "coventry city"
+        ],
+        "away": [
+          "chelsea"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "home": "Santa Clara",
+      "away": "Estrela",
+      "league": "por.1",
+      "leagueName": "Portuguese Primeira Liga",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-27",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-27",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "odds page yielded no 1X2 table"
     }
   ],
   "version": 1,

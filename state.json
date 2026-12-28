@@ -448,7 +448,9 @@
     "2026-12-26|hull city|liverpool": "https://www.flashscore.com/match/football/hull-city-S66R0t75/liverpool-lId4TMwf/?mid=hxTNa4T7",
     "2026-12-27|santa clara|estrela": "https://www.flashscore.com/match/football/estrela-da-amadora-hrYABE5k/santa-clara-YmQyLBJf/?mid=QomInc6c",
     "2026-12-27|manchester united|nottingham forest": "https://www.flashscore.com/match/football/manchester-united-ppjDR086/nottingham-UsushcZr/",
-    "2026-12-27|crystal palace|arsenal": "https://www.flashscore.com/match/football/arsenal-hA1Zm19f/crystal-palace-AovF1Mia/?mid=GEQx986L"
+    "2026-12-27|crystal palace|arsenal": "https://www.flashscore.com/match/football/arsenal-hA1Zm19f/crystal-palace-AovF1Mia/?mid=GEQx986L",
+    "2026-12-28|maritimo|braga": "https://www.flashscore.com/match/football/braga-dpUer7ht/maritimo-noguvetP/?mid=fq6hWyMG",
+    "2026-12-28|gil vicente|arouca": "https://www.flashscore.com/match/football/arouca-fJqfm7CG/gil-vicente-CS0fFFd8/?mid=8S7pYci4"
   },
   "harvested": [
     "2026-10-26|paris saint germain|lyon",
@@ -790,90 +792,11 @@
     "2026-12-21|fc famalicao|fc porto",
     "2026-12-26|everton|sunderland",
     "2026-12-26|hull city|liverpool",
-    "2026-12-27|santa clara|estrela"
+    "2026-12-27|santa clara|estrela",
+    "2026-12-27|crystal palace|arsenal"
   ],
-  "lastRun": "2026-12-27T20:12:43.374Z",
+  "lastRun": "2026-12-28T00:02:04.588Z",
   "pending": [
-    {
-      "date": "2026-12-26",
-      "home": "Aston Villa",
-      "away": "Leeds United",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "aston villa"
-        ],
-        "away": [
-          "leeds united"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-26",
-      "home": "Fulham",
-      "away": "Brighton & Hove Albion",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "fulham"
-        ],
-        "away": [
-          "brighton hove albion"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-26",
-      "home": "Ipswich Town",
-      "away": "Brentford",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "ipswich town"
-        ],
-        "away": [
-          "brentford"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-26",
-      "home": "Tottenham Hotspur",
-      "away": "AFC Bournemouth",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "tottenham hotspur"
-        ],
-        "away": [
-          "afc bournemouth"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-26",
-      "home": "Newcastle United",
-      "away": "Manchester City",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "newcastle united"
-        ],
-        "away": [
-          "manchester city"
-        ]
-      }
-    },
     {
       "date": "2026-12-27",
       "home": "Coventry City",
@@ -887,6 +810,39 @@
         ],
         "away": [
           "chelsea"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "home": "Maritimo",
+      "away": "Braga",
+      "league": "por.1",
+      "leagueName": "Portuguese Primeira Liga",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-28",
+      "home": "Gil Vicente",
+      "away": "Arouca",
+      "league": "por.1",
+      "leagueName": "Portuguese Primeira Liga",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-28",
+      "home": "FC Porto",
+      "away": "C.D. Nacional",
+      "league": "por.1",
+      "leagueName": "Portuguese Primeira Liga",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "fc porto",
+          "porto"
+        ],
+        "away": [
+          "c d nacional"
         ]
       }
     }
@@ -909,7 +865,7 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-27T20:12:43.938Z",
+    "at": "2026-12-28T00:02:04.978Z",
     "sent": 1,
     "stored": 1,
     "keptHarvested": true,
@@ -1252,12 +1208,13 @@
     "2026-12-21|fc famalicao|fc porto": true,
     "2026-12-26|everton|sunderland": true,
     "2026-12-26|hull city|liverpool": true,
-    "2026-12-27|santa clara|estrela": true
+    "2026-12-27|santa clara|estrela": true,
+    "2026-12-27|crystal palace|arsenal": true
   },
   "lastVerify": {
-    "at": "2026-12-27T20:12:45.332Z",
+    "at": "2026-12-28T00:02:06.396Z",
     "verified": [
-      "2026-12-27|santa clara|estrela"
+      "2026-12-27|crystal palace|arsenal"
     ],
     "failed": {}
   }

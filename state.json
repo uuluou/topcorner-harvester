@@ -798,9 +798,11 @@
     "2026-12-27|santa clara|estrela",
     "2026-12-27|crystal palace|arsenal",
     "2026-12-28|maritimo|braga",
-    "2026-12-28|gil vicente|arouca"
+    "2026-12-28|gil vicente|arouca",
+    "2026-12-29|casa pia|fc famalicao",
+    "2026-12-29|everton|manchester city"
   ],
-  "lastRun": "2026-12-29T16:24:56.140Z",
+  "lastRun": "2026-12-29T22:21:41.823Z",
   "pending": [
     {
       "date": "2026-12-28",
@@ -821,19 +823,11 @@
     },
     {
       "date": "2026-12-29",
-      "home": "Casa Pia",
-      "away": "FC Famalicao",
-      "league": "por.1",
-      "leagueName": "Portuguese Primeira Liga",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-29",
       "home": "Hull City",
       "away": "Leeds United",
       "league": "eng.1",
       "leagueName": "English Premier League",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "hull city"
@@ -849,7 +843,7 @@
       "away": "Brighton & Hove Albion",
       "league": "eng.1",
       "leagueName": "English Premier League",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "tottenham hotspur"
@@ -858,22 +852,6 @@
           "brighton hove albion"
         ]
       }
-    },
-    {
-      "date": "2026-12-29",
-      "home": "Everton",
-      "away": "Manchester City",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-29",
-      "home": "Benfica",
-      "away": "Sporting CP",
-      "league": "por.1",
-      "leagueName": "Portuguese Primeira Liga",
-      "reason": "odds page yielded no 1X2 table"
     }
   ],
   "version": 1,
@@ -894,7 +872,7 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-29T00:58:06.826Z",
+    "at": "2026-12-29T22:21:42.523Z",
     "sent": 2,
     "stored": 2,
     "keptHarvested": true,
@@ -1240,13 +1218,15 @@
     "2026-12-27|santa clara|estrela": true,
     "2026-12-27|crystal palace|arsenal": true,
     "2026-12-28|maritimo|braga": true,
-    "2026-12-28|gil vicente|arouca": true
+    "2026-12-28|gil vicente|arouca": true,
+    "2026-12-29|casa pia|fc famalicao": true,
+    "2026-12-29|everton|manchester city": true
   },
   "lastVerify": {
-    "at": "2026-12-29T00:58:09.115Z",
+    "at": "2026-12-29T22:21:44.387Z",
     "verified": [
-      "2026-12-28|maritimo|braga",
-      "2026-12-28|gil vicente|arouca"
+      "2026-12-29|casa pia|fc famalicao",
+      "2026-12-29|everton|manchester city"
     ],
     "failed": {}
   }

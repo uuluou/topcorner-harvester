@@ -805,39 +805,123 @@
     "2026-12-28|gil vicente|arouca",
     "2026-12-29|casa pia|fc famalicao",
     "2026-12-29|everton|manchester city",
-    "2026-12-29|benfica|sporting cp"
+    "2026-12-29|benfica|sporting cp",
+    "2026-12-30|fulham|arsenal",
+    "2026-12-30|manchester united|sunderland",
+    "2026-12-30|aston villa|liverpool",
+    "2026-12-30|estoril|alverca"
   ],
-  "lastRun": "2026-12-30T21:11:13.782Z",
+  "lastRun": "2026-12-30T23:26:45.560Z",
   "pending": [
     {
-      "date": "2026-12-29",
-      "home": "Hull City",
-      "away": "Leeds United",
+      "date": "2026-12-30",
+      "home": "Coventry City",
+      "away": "Brentford",
       "league": "eng.1",
       "leagueName": "English Premier League",
       "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
-          "hull city"
+          "coventry city"
         ],
         "away": [
-          "leeds united"
+          "brentford"
         ]
       }
     },
     {
-      "date": "2026-12-29",
-      "home": "Tottenham Hotspur",
-      "away": "Brighton & Hove Albion",
+      "date": "2026-12-30",
+      "home": "Crystal Palace",
+      "away": "AFC Bournemouth",
       "league": "eng.1",
       "leagueName": "English Premier League",
       "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
-          "tottenham hotspur"
+          "crystal palace"
         ],
         "away": [
-          "brighton hove albion"
+          "afc bournemouth"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "home": "Newcastle United",
+      "away": "Nottingham Forest",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "no flashscore url (mapping + discovery missed)",
+      "tried": {
+        "home": [
+          "newcastle united"
+        ],
+        "away": [
+          "nottingham forest"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "no flashscore url (mapping + discovery missed)",
+      "tried": {
+        "home": [
+          "ipswich town"
+        ],
+        "away": [
+          "chelsea"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "home": "Al Ettifaq",
+      "away": "Al Fayha",
+      "league": "ksa.1",
+      "leagueName": "Saudi Pro League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "al ettifaq"
+        ],
+        "away": [
+          "al fayha"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "home": "Al Kholood",
+      "away": "Al Hazem",
+      "league": "ksa.1",
+      "leagueName": "Saudi Pro League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "al kholood"
+        ],
+        "away": [
+          "al hazem"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "home": "Al Ittihad",
+      "away": "Al Taawoun",
+      "league": "ksa.1",
+      "leagueName": "Saudi Pro League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "al ittihad"
+        ],
+        "away": [
+          "al taawoun"
         ]
       }
     }
@@ -860,9 +944,9 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-30T02:52:48.383Z",
-    "sent": 1,
-    "stored": 1,
+    "at": "2026-12-30T23:26:46.606Z",
+    "sent": 4,
+    "stored": 4,
     "keptHarvested": true,
     "prunedKeys": []
   },
@@ -1209,12 +1293,19 @@
     "2026-12-28|gil vicente|arouca": true,
     "2026-12-29|casa pia|fc famalicao": true,
     "2026-12-29|everton|manchester city": true,
-    "2026-12-29|benfica|sporting cp": true
+    "2026-12-29|benfica|sporting cp": true,
+    "2026-12-30|fulham|arsenal": true,
+    "2026-12-30|manchester united|sunderland": true,
+    "2026-12-30|aston villa|liverpool": true,
+    "2026-12-30|estoril|alverca": true
   },
   "lastVerify": {
-    "at": "2026-12-30T02:52:49.148Z",
+    "at": "2026-12-30T23:26:49.813Z",
     "verified": [
-      "2026-12-29|benfica|sporting cp"
+      "2026-12-30|fulham|arsenal",
+      "2026-12-30|manchester united|sunderland",
+      "2026-12-30|aston villa|liverpool",
+      "2026-12-30|estoril|alverca"
     ],
     "failed": {}
   }

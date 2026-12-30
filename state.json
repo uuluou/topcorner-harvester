@@ -807,7 +807,7 @@
     "2026-12-29|everton|manchester city",
     "2026-12-29|benfica|sporting cp"
   ],
-  "lastRun": "2026-12-30T10:26:00.082Z",
+  "lastRun": "2026-12-30T21:11:13.782Z",
   "pending": [
     {
       "date": "2026-12-29",
@@ -840,102 +840,6 @@
           "brighton hove albion"
         ]
       }
-    },
-    {
-      "date": "2026-12-30",
-      "home": "Coventry City",
-      "away": "Brentford",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "coventry city"
-        ],
-        "away": [
-          "brentford"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-30",
-      "home": "Crystal Palace",
-      "away": "AFC Bournemouth",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "crystal palace"
-        ],
-        "away": [
-          "afc bournemouth"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-30",
-      "home": "Fulham",
-      "away": "Arsenal",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-30",
-      "home": "Manchester United",
-      "away": "Sunderland",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-30",
-      "home": "Newcastle United",
-      "away": "Nottingham Forest",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "newcastle united"
-        ],
-        "away": [
-          "nottingham forest"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-30",
-      "home": "Aston Villa",
-      "away": "Liverpool",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-30",
-      "home": "Ipswich Town",
-      "away": "Chelsea",
-      "league": "eng.1",
-      "leagueName": "English Premier League",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "ipswich town"
-        ],
-        "away": [
-          "chelsea"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-30",
-      "home": "Estoril",
-      "away": "Alverca",
-      "league": "por.1",
-      "leagueName": "Portuguese Primeira Liga",
-      "reason": "odds page yielded no 1X2 table"
     }
   ],
   "version": 1,

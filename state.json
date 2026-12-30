@@ -453,7 +453,11 @@
     "2026-12-28|gil vicente|arouca": "https://www.flashscore.com/match/football/arouca-fJqfm7CG/gil-vicente-CS0fFFd8/?mid=8S7pYci4",
     "2026-12-29|casa pia|fc famalicao": "https://www.flashscore.com/match/football/casa-pia-QFHt9Zgs/famalicao-ABBgitC3/?mid=88HjCGUp",
     "2026-12-29|everton|manchester city": "https://www.flashscore.com/match/football/everton-KluSTr9s/manchester-city-Wtn9Stg0/?mid=CrmTS2cf",
-    "2026-12-29|benfica|sporting cp": "https://www.flashscore.com/match/football/benfica-zBkyuyRI/sporting-cp-tljXuHBC/?mid=Ig5PpyyA"
+    "2026-12-29|benfica|sporting cp": "https://www.flashscore.com/match/football/benfica-zBkyuyRI/sporting-cp-tljXuHBC/?mid=Ig5PpyyA",
+    "2026-12-30|fulham|arsenal": "https://www.flashscore.com/match/football/arsenal-hA1Zm19f/fulham-69ZiU2Om/?mid=K8jyRtS6",
+    "2026-12-30|manchester united|sunderland": "https://www.flashscore.com/match/football/manchester-united-ppjDR086/sunderland-WSzc94ws/?mid=zgn0s2Cm",
+    "2026-12-30|aston villa|liverpool": "https://www.flashscore.com/match/football/aston-villa-W00wmLO0/liverpool-lId4TMwf/?mid=2kB3CsDD",
+    "2026-12-30|estoril|alverca": "https://www.flashscore.com/match/football/alverca-roaMksQg/estoril-htoKuYZl/?mid=zF9xzKMi"
   },
   "harvested": [
     "2026-10-26|paris saint germain|lyon",
@@ -800,27 +804,11 @@
     "2026-12-28|maritimo|braga",
     "2026-12-28|gil vicente|arouca",
     "2026-12-29|casa pia|fc famalicao",
-    "2026-12-29|everton|manchester city"
+    "2026-12-29|everton|manchester city",
+    "2026-12-29|benfica|sporting cp"
   ],
-  "lastRun": "2026-12-29T22:21:41.823Z",
+  "lastRun": "2026-12-30T02:52:47.926Z",
   "pending": [
-    {
-      "date": "2026-12-28",
-      "home": "FC Porto",
-      "away": "C.D. Nacional",
-      "league": "por.1",
-      "leagueName": "Portuguese Primeira Liga",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "fc porto",
-          "porto"
-        ],
-        "away": [
-          "c d nacional"
-        ]
-      }
-    },
     {
       "date": "2026-12-29",
       "home": "Hull City",
@@ -852,6 +840,102 @@
           "brighton hove albion"
         ]
       }
+    },
+    {
+      "date": "2026-12-30",
+      "home": "Coventry City",
+      "away": "Brentford",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "coventry city"
+        ],
+        "away": [
+          "brentford"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "home": "Crystal Palace",
+      "away": "AFC Bournemouth",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "crystal palace"
+        ],
+        "away": [
+          "afc bournemouth"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-30",
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-30",
+      "home": "Newcastle United",
+      "away": "Nottingham Forest",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "newcastle united"
+        ],
+        "away": [
+          "nottingham forest"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2026-12-30",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "ipswich town"
+        ],
+        "away": [
+          "chelsea"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "home": "Estoril",
+      "away": "Alverca",
+      "league": "por.1",
+      "leagueName": "Portuguese Primeira Liga",
+      "reason": "odds page yielded no 1X2 table"
     }
   ],
   "version": 1,
@@ -872,9 +956,9 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-29T22:21:42.523Z",
-    "sent": 2,
-    "stored": 2,
+    "at": "2026-12-30T02:52:48.383Z",
+    "sent": 1,
+    "stored": 1,
     "keptHarvested": true,
     "prunedKeys": []
   },
@@ -1220,13 +1304,13 @@
     "2026-12-28|maritimo|braga": true,
     "2026-12-28|gil vicente|arouca": true,
     "2026-12-29|casa pia|fc famalicao": true,
-    "2026-12-29|everton|manchester city": true
+    "2026-12-29|everton|manchester city": true,
+    "2026-12-29|benfica|sporting cp": true
   },
   "lastVerify": {
-    "at": "2026-12-29T22:21:44.387Z",
+    "at": "2026-12-30T02:52:49.148Z",
     "verified": [
-      "2026-12-29|casa pia|fc famalicao",
-      "2026-12-29|everton|manchester city"
+      "2026-12-29|benfica|sporting cp"
     ],
     "failed": {}
   }

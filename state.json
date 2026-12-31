@@ -457,7 +457,9 @@
     "2026-12-30|fulham|arsenal": "https://www.flashscore.com/match/football/arsenal-hA1Zm19f/fulham-69ZiU2Om/?mid=K8jyRtS6",
     "2026-12-30|manchester united|sunderland": "https://www.flashscore.com/match/football/manchester-united-ppjDR086/sunderland-WSzc94ws/?mid=zgn0s2Cm",
     "2026-12-30|aston villa|liverpool": "https://www.flashscore.com/match/football/aston-villa-W00wmLO0/liverpool-lId4TMwf/?mid=2kB3CsDD",
-    "2026-12-30|estoril|alverca": "https://www.flashscore.com/match/football/alverca-roaMksQg/estoril-htoKuYZl/?mid=zF9xzKMi"
+    "2026-12-30|estoril|alverca": "https://www.flashscore.com/match/football/alverca-roaMksQg/estoril-htoKuYZl/?mid=zF9xzKMi",
+    "2026-12-31|al ettifaq|al fayha": "https://www.flashscore.com/match/football/al-ettifaq-fc-ncrXAWGn/al-fayha-Meknfpi2/?mid=KnkjrKTa",
+    "2026-12-31|al kholood|al hazem": "https://www.flashscore.com/match/football/al-hazem-rass-YZFeqj3D/al-kholood-Mqs1WbFK/?mid=h0mbtbbC"
   },
   "harvested": [
     "2026-10-26|paris saint germain|lyon",
@@ -811,7 +813,7 @@
     "2026-12-30|aston villa|liverpool",
     "2026-12-30|estoril|alverca"
   ],
-  "lastRun": "2026-12-30T23:26:45.560Z",
+  "lastRun": "2026-12-31T03:49:06.453Z",
   "pending": [
     {
       "date": "2026-12-30",
@@ -883,15 +885,7 @@
       "away": "Al Fayha",
       "league": "ksa.1",
       "leagueName": "Saudi Pro League",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "al ettifaq"
-        ],
-        "away": [
-          "al fayha"
-        ]
-      }
+      "reason": "odds page yielded no 1X2 table"
     },
     {
       "date": "2026-12-31",
@@ -899,15 +893,7 @@
       "away": "Al Hazem",
       "league": "ksa.1",
       "leagueName": "Saudi Pro League",
-      "reason": "no flashscore url for odds",
-      "tried": {
-        "home": [
-          "al kholood"
-        ],
-        "away": [
-          "al hazem"
-        ]
-      }
+      "reason": "odds page yielded no 1X2 table"
     },
     {
       "date": "2026-12-31",

@@ -811,9 +811,11 @@
     "2026-12-30|fulham|arsenal",
     "2026-12-30|manchester united|sunderland",
     "2026-12-30|aston villa|liverpool",
-    "2026-12-30|estoril|alverca"
+    "2026-12-30|estoril|alverca",
+    "2026-12-31|al ettifaq|al fayha",
+    "2026-12-31|al kholood|al hazem"
   ],
-  "lastRun": "2026-12-31T11:41:34.632Z",
+  "lastRun": "2026-12-31T19:07:25.243Z",
   "pending": [
     {
       "date": "2026-12-30",
@@ -881,27 +883,11 @@
     },
     {
       "date": "2026-12-31",
-      "home": "Al Ettifaq",
-      "away": "Al Fayha",
-      "league": "ksa.1",
-      "leagueName": "Saudi Pro League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-31",
-      "home": "Al Kholood",
-      "away": "Al Hazem",
-      "league": "ksa.1",
-      "leagueName": "Saudi Pro League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2026-12-31",
       "home": "Al Ittihad",
       "away": "Al Taawoun",
       "league": "ksa.1",
       "leagueName": "Saudi Pro League",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "al ittihad"
@@ -930,9 +916,9 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2026-12-30T23:26:46.606Z",
-    "sent": 4,
-    "stored": 4,
+    "at": "2026-12-31T19:07:25.921Z",
+    "sent": 2,
+    "stored": 2,
     "keptHarvested": true,
     "prunedKeys": []
   },
@@ -1283,15 +1269,15 @@
     "2026-12-30|fulham|arsenal": true,
     "2026-12-30|manchester united|sunderland": true,
     "2026-12-30|aston villa|liverpool": true,
-    "2026-12-30|estoril|alverca": true
+    "2026-12-30|estoril|alverca": true,
+    "2026-12-31|al ettifaq|al fayha": true,
+    "2026-12-31|al kholood|al hazem": true
   },
   "lastVerify": {
-    "at": "2026-12-30T23:26:49.813Z",
+    "at": "2026-12-31T19:07:27.536Z",
     "verified": [
-      "2026-12-30|fulham|arsenal",
-      "2026-12-30|manchester united|sunderland",
-      "2026-12-30|aston villa|liverpool",
-      "2026-12-30|estoril|alverca"
+      "2026-12-31|al ettifaq|al fayha",
+      "2026-12-31|al kholood|al hazem"
     ],
     "failed": {}
   }

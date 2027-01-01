@@ -819,7 +819,7 @@
     "2026-12-31|al kholood|al hazem",
     "2027-01-01|abha|al fateh"
   ],
-  "lastRun": "2027-01-01T16:00:41.408Z",
+  "lastRun": "2027-01-01T22:08:42.125Z",
   "pending": [
     {
       "date": "2026-12-31",
@@ -839,19 +839,11 @@
     },
     {
       "date": "2027-01-01",
-      "home": "Al Nassr",
-      "away": "Al Hilal",
-      "league": "ksa.1",
-      "leagueName": "Saudi Pro League",
-      "reason": "odds page yielded no 1X2 table"
-    },
-    {
-      "date": "2027-01-01",
       "home": "Leeds United",
       "away": "Everton",
       "league": "eng.1",
       "leagueName": "English Premier League",
-      "reason": "no flashscore url for odds",
+      "reason": "no flashscore url (mapping + discovery missed)",
       "tried": {
         "home": [
           "leeds united"
@@ -880,11 +872,14 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2027-01-01T16:00:41.861Z",
-    "sent": 1,
-    "stored": 1,
-    "keptHarvested": true,
-    "prunedKeys": []
+    "at": "2027-01-01T22:08:42.336Z",
+    "sent": 2,
+    "stored": 0,
+    "keptHarvested": false,
+    "prunedKeys": [
+      "2027-01-01|neom sc|al ahli",
+      "2027-01-01|al nassr|al hilal"
+    ]
   },
   "verifiedStored": {
     "2026-10-29|al khaleej|al hazem": true,

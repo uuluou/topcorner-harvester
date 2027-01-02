@@ -462,7 +462,26 @@
     "2026-12-31|al kholood|al hazem": "https://www.flashscore.com/match/football/al-hazem-rass-YZFeqj3D/al-kholood-Mqs1WbFK/?mid=h0mbtbbC",
     "2027-01-01|abha|al fateh": "https://www.flashscore.com/match/football/abha-lnEqnhJf/al-fateh-OIDqIbjd/?mid=MZTNdJrg",
     "2027-01-01|neom sc|al ahli": "https://www.flashscore.com/match/football/al-ahli-sc-0MHmoCY0/neom-sc-SOrkawEs/?mid=CMorptam",
-    "2027-01-01|al nassr|al hilal": "https://www.flashscore.com/match/football/al-hilal-hxxcePl9/al-nassr-h4I89ZuE/?mid=lMVFbuEt"
+    "2027-01-01|al nassr|al hilal": "https://www.flashscore.com/match/football/al-hilal-hxxcePl9/al-nassr-h4I89ZuE/?mid=lMVFbuEt",
+    "2027-01-02|cagliari|genoa": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/genoa-d0PJxeie/?mid=beL9jok1",
+    "2027-01-02|rayo vallecano|atletico madrid": "https://www.flashscore.com/match/football/atl-madrid-jaarqpLQ/rayo-vallecano-8bcjFy6O/",
+    "2027-01-02|al faisaly|al riyadh": "https://www.flashscore.com/match/football/al-faisaly-AsIgIB3d/al-riyadh-l6Iu2w06/?mid=xQzvgyrI",
+    "2027-01-02|fiorentina|lazio": "https://www.flashscore.com/match/football/fiorentina-Q3A3IbXH/lazio-URcSl02h/?mid=YR21dywK",
+    "2027-01-02|torino|venezia": "https://www.flashscore.com/match/football/torino-MZFZnvX4/venezia-MkPmVv50/?mid=8rK5hSyn",
+    "2027-01-02|al diriyah|al shabab": "https://www.flashscore.com/match/football/al-diriyah-URqHJiim/al-shabab-Gzqmz0ya/?mid=0Qj6vxTO",
+    "2027-01-02|brentford|crystal palace": "https://www.flashscore.com/match/football/brentford-xYe7DwID/crystal-palace-AovF1Mia/?mid=29muR1q4",
+    "2027-01-02|nottingham forest|fulham": "https://www.flashscore.com/match/football/fulham-69ZiU2Om/nottingham-UsushcZr/",
+    "2027-01-02|sunderland|hull city": "https://www.flashscore.com/match/football/hull-city-S66R0t75/sunderland-WSzc94ws/?mid=jVPbWdLq",
+    "2027-01-02|levante|valencia": "https://www.flashscore.com/match/football/levante-G8FL0ShI/valencia-CQeaytrD/?mid=GOV8aKQi",
+    "2027-01-02|brest|marseille": "https://www.flashscore.com/match/football/brest-Cr4VGaUl/marseille-SblU3Hee/?mid=S6i8QRcT",
+    "2027-01-02|al qadsiah|al khaleej": "https://www.flashscore.com/match/football/al-khaleej-UanWW9fq/al-qadsiah-tvQZtrTd/?mid=UaXVfcD5",
+    "2027-01-02|as roma|frosinone": "https://www.flashscore.com/match/football/as-roma-zVqqL0ma/frosinone-pfo9H1Wp/?mid=I1geoBUI",
+    "2027-01-02|real sociedad|osasuna": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/real-sociedad-jNvak2f3/?mid=QkTmCcAc",
+    "2027-01-02|monza|ac milan": "https://www.flashscore.com/match/football/ac-milan-8Sa8HInO/monza-4YSMlwj7/?mid=xOiukgVg",
+    "2027-01-02|espanyol|barcelona": "https://www.flashscore.com/match/football/barcelona-SKbpVP5K/espanyol-QFfPdh1J/?mid=OUrNyHYp",
+    "2027-01-02|as monaco|nice": "https://www.flashscore.com/match/football/monaco-2PIvr8o4/nice-YagoQJpq/?mid=z7DCMIde",
+    "2027-01-02|toulouse|angers": "https://www.flashscore.com/match/football/angers-SAlF91iL/toulouse-MLmY2yB1/?mid=zR36r0JE",
+    "2027-01-02|sporting cp|santa clara": "https://www.flashscore.com/match/football/santa-clara-YmQyLBJf/sporting-cp-tljXuHBC/?mid=IwRpAi4L"
   },
   "harvested": [
     "2026-10-26|paris saint germain|lyon",
@@ -817,26 +836,12 @@
     "2026-12-30|estoril|alverca",
     "2026-12-31|al ettifaq|al fayha",
     "2026-12-31|al kholood|al hazem",
-    "2027-01-01|abha|al fateh"
+    "2027-01-01|abha|al fateh",
+    "2027-01-01|neom sc|al ahli",
+    "2027-01-01|al nassr|al hilal"
   ],
-  "lastRun": "2027-01-01T22:08:42.125Z",
+  "lastRun": "2027-01-02T02:45:57.317Z",
   "pending": [
-    {
-      "date": "2026-12-31",
-      "home": "Al Ittihad",
-      "away": "Al Taawoun",
-      "league": "ksa.1",
-      "leagueName": "Saudi Pro League",
-      "reason": "no flashscore url (mapping + discovery missed)",
-      "tried": {
-        "home": [
-          "al ittihad"
-        ],
-        "away": [
-          "al taawoun"
-        ]
-      }
-    },
     {
       "date": "2027-01-01",
       "home": "Leeds United",
@@ -852,6 +857,254 @@
           "everton"
         ]
       }
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Cagliari",
+      "away": "Genoa",
+      "league": "ita.1",
+      "leagueName": "Italian Serie A",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Brighton & Hove Albion",
+      "away": "Manchester United",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "brighton hove albion"
+        ],
+        "away": [
+          "manchester united"
+        ]
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Rayo Vallecano",
+      "away": "Atlético Madrid",
+      "league": "esp.1",
+      "leagueName": "Spanish LALIGA",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Al Faisaly",
+      "away": "Al Riyadh",
+      "league": "ksa.1",
+      "leagueName": "Saudi Pro League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Fiorentina",
+      "away": "Lazio",
+      "league": "ita.1",
+      "leagueName": "Italian Serie A",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Torino",
+      "away": "Venezia",
+      "league": "ita.1",
+      "leagueName": "Italian Serie A",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Al Diriyah",
+      "away": "Al Shabab",
+      "league": "ksa.1",
+      "leagueName": "Saudi Pro League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Arsenal",
+      "away": "Ipswich Town",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "arsenal"
+        ],
+        "away": [
+          "ipswich town"
+        ]
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "liverpool"
+        ],
+        "away": [
+          "coventry city"
+        ]
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Nottingham Forest",
+      "away": "Fulham",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Sunderland",
+      "away": "Hull City",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Levante",
+      "away": "Valencia",
+      "league": "esp.1",
+      "leagueName": "Spanish LALIGA",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Brest",
+      "away": "Marseille",
+      "league": "fra.1",
+      "leagueName": "French Ligue 1",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Al Qadsiah",
+      "away": "Al Khaleej",
+      "league": "ksa.1",
+      "leagueName": "Saudi Pro League",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2027-01-02",
+      "home": "AS Roma",
+      "away": "Frosinone",
+      "league": "ita.1",
+      "leagueName": "Italian Serie A",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2027-01-02",
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa",
+      "league": "eng.1",
+      "leagueName": "English Premier League",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "afc bournemouth"
+        ],
+        "away": [
+          "aston villa"
+        ]
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Real Sociedad",
+      "away": "Osasuna",
+      "league": "esp.1",
+      "leagueName": "Spanish LALIGA",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Monza",
+      "away": "AC Milan",
+      "league": "ita.1",
+      "leagueName": "Italian Serie A",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Espanyol",
+      "away": "Barcelona",
+      "league": "esp.1",
+      "leagueName": "Spanish LALIGA",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2027-01-02",
+      "home": "AS Monaco",
+      "away": "Nice",
+      "league": "fra.1",
+      "leagueName": "French Ligue 1",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Lorient",
+      "away": "AJ Auxerre",
+      "league": "fra.1",
+      "leagueName": "French Ligue 1",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "lorient"
+        ],
+        "away": [
+          "aj auxerre"
+        ]
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Toulouse",
+      "away": "Angers",
+      "league": "fra.1",
+      "leagueName": "French Ligue 1",
+      "reason": "odds page yielded no 1X2 table"
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Troyes",
+      "away": "Stade Rennais",
+      "league": "fra.1",
+      "leagueName": "French Ligue 1",
+      "reason": "no flashscore url for odds",
+      "tried": {
+        "home": [
+          "troyes"
+        ],
+        "away": [
+          "stade rennais"
+        ]
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Sporting CP",
+      "away": "Santa Clara",
+      "league": "por.1",
+      "leagueName": "Portuguese Primeira Liga",
+      "reason": "odds page yielded no 1X2 table"
     }
   ],
   "version": 1,
@@ -872,14 +1125,11 @@
   },
   "requeuePool": [],
   "lastPost": {
-    "at": "2027-01-01T22:08:42.336Z",
+    "at": "2027-01-02T02:45:57.969Z",
     "sent": 2,
-    "stored": 0,
-    "keptHarvested": false,
-    "prunedKeys": [
-      "2027-01-01|neom sc|al ahli",
-      "2027-01-01|al nassr|al hilal"
-    ]
+    "stored": 2,
+    "keptHarvested": true,
+    "prunedKeys": []
   },
   "verifiedStored": {
     "2026-10-29|al khaleej|al hazem": true,
@@ -1231,12 +1481,15 @@
     "2026-12-30|estoril|alverca": true,
     "2026-12-31|al ettifaq|al fayha": true,
     "2026-12-31|al kholood|al hazem": true,
-    "2027-01-01|abha|al fateh": true
+    "2027-01-01|abha|al fateh": true,
+    "2027-01-01|neom sc|al ahli": true,
+    "2027-01-01|al nassr|al hilal": true
   },
   "lastVerify": {
-    "at": "2027-01-01T16:00:42.657Z",
+    "at": "2027-01-02T02:45:59.434Z",
     "verified": [
-      "2027-01-01|abha|al fateh"
+      "2027-01-01|neom sc|al ahli",
+      "2027-01-01|al nassr|al hilal"
     ],
     "failed": {}
   }
